@@ -1,0 +1,1046 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:57:53.504104+09:00",
+  "total": 80,
+  "counts": {
+    "기타": 5,
+    "유통·채널": 17,
+    "ODM·OEM": 11,
+    "브랜드": 11,
+    "수출·해외": 27,
+    "원료·부자재": 6,
+    "주가·시황": 1,
+    "실적·공시": 1,
+    "규제·정책": 1
+  },
+  "briefing": null,
+  "failed_feeds": [],
+  "articles": [
+    {
+      "title": "화장품신문 (Beautynury.com) :: 뷰티 투자시장 다시 활기, 달라진 자본의 선택",
+      "source": "뷰티누리",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rcm5DVmNJQXRsWFBxcUluTllReE9tMm93R3ZoYUxMaWl0Ty1RV2cybmoyUVpKOVdUeHZkSXV3V19kVkJNNmY0T0F0R3ptNks1LXJ1SjBOQ1pBRGZZbERr?oc=5",
+      "published": "2026-12-08T06:00:00+09:00",
+      "snippet": "화장품신문 (Beautynury.com) :: 뷰티 투자시장 다시 활기, 달라진 자본의 선택 뷰티누리",
+      "query": "화장품 원료 기업",
+      "duplicates": 27,
+      "category": "기타",
+      "relevance": 27,
+      "companies": []
+    },
+    {
+      "title": "아모레퍼시픽, 美 아마존 블랙프라이데이 최대 매출…일리윤·미쟝센 6배 성장 - www.thepowernews.co.kr",
+      "source": "www.thepowernews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55Z0ltak5RcDdCZmxhLVhIdzJHdWhGeEozWWtIYUtWRzNKUUdDa2JQNktCSWVuZWU4alFmS2pRYVBCMWVYaTg5WHktQXdlNUVybFNjSTlfbE1laGJxTFFIcmFsX2FqSWlXMTZzMVhYWUVuMkhxaUVxT3lZay0wZw?oc=5",
+      "published": "2026-12-08T10:36:18+09:00",
+      "snippet": "아모레퍼시픽, 美 아마존 블랙프라이데이 최대 매출…일리윤·미쟝센 6배 성장 www.thepowernews.co.kr",
+      "query": "아모레퍼시픽",
+      "duplicates": 23,
+      "category": "유통·채널",
+      "relevance": 25,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "이경수 코스맥스 회장, 금탑산업훈장 수훈···ODM 최초 '3억불 수출의 탑'",
+      "source": "스마트비즈",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZeTY5NC1VYXQxUTczTVRZMUNzM3lsNkJROUNoTDRSWElqVGxWbGlsVDUxVEFKTXNjYi05SjZ4aWE4MmhKU0NmVjMzaFFmZUg3V2ZBbkdNbV9fVlk3dEd1Q1BpMkZYa1FvUHU3Nw?oc=5",
+      "published": "2026-12-07T17:14:52+09:00",
+      "snippet": "이경수 코스맥스 회장, 금탑산업훈장 수훈···ODM 최초 '3억불 수출의 탑' 스마트비즈",
+      "query": "화장품 수출",
+      "duplicates": 19,
+      "category": "ODM·OEM",
+      "relevance": 22,
+      "companies": [
+        "코스맥스"
+      ]
+    },
+    {
+      "title": "에이피알, 메디큐브 국내 약국 유통망 100여 곳 확대 추진·외국인 K뷰티 수요 공략",
+      "source": "코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uQjJ2aW53YjlnQURETHJaUDhNMkVMVzBCMjFxUlBrMWlJbXFHRG5yTklSaVBvUmpSYXdvdXU4bU51eGpacUNOMEl1UWJrZEJUVGNrYjFoN1NrS25DdHVwREp2UQ?oc=5",
+      "published": "2026-12-08T13:36:54+09:00",
+      "snippet": "에이피알, 메디큐브 국내 약국 유통망 100여 곳 확대 추진·외국인 K뷰티 수요 공략 코스인코리아닷컴",
+      "query": "K뷰티",
+      "duplicates": 15,
+      "category": "유통·채널",
+      "relevance": 17,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "에이피알 메디큐브, 외국인 관광객 약국 소비 공략…이달 전국 100여곳 입점",
+      "source": "한국면세뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hcVprbjFmYkZieFVRZnJ2eTc4bjZNZktPdFVjaHMtb1VMT1U0NmdOeDlvNjNFXzE4cXpFLWtJbVZYM3p1aG5UbDVYNWktMHNZM2tEMml3akt5SG55UVZoS29zMFcwOHVXSUE?oc=5",
+      "published": "2026-12-08T09:41:42+09:00",
+      "snippet": "에이피알 메디큐브, 외국인 관광객 약국 소비 공략…이달 전국 100여곳 입점 한국면세뉴스",
+      "query": "에이피알 뷰티",
+      "duplicates": 15,
+      "category": "유통·채널",
+      "relevance": 17,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "아모레퍼시픽, 美아마존 블랙프라이데이 매출 신기록…5개 브랜드 톱100 진입",
+      "source": "위키리크스한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56WEsxUkhFekFzMmx2cFA3VG12SnI5MWJzTkpPVkEtTkpfcHhmQzhQZTQ4TUxtdnh1SDJ4MVNycGtfYk1jYkJwN0prTm9rYV9LRmlQWEZjWmxnekg1c3ltVTZZNHpERElPUXE2V2x1TFU?oc=5",
+      "published": "2026-12-08T10:50:48+09:00",
+      "snippet": "아모레퍼시픽, 美아마존 블랙프라이데이 매출 신기록…5개 브랜드 톱100 진입 위키리크스한국",
+      "query": "아모레퍼시픽",
+      "duplicates": 13,
+      "category": "브랜드",
+      "relevance": 16,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "K뷰티 수출 성장판 미국으로 이동... 수출 성공 공식도 변화 [K뷰티 수출 지형 진단②]",
+      "source": "시장경제신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yQ2ZiR2RaS3dFYTRyRmlfQS1CbU5JZ25PTHlVc1liWW9nN0xNclhCb3l4NWd5N0RVR0NjMEFhR3AzTmpZQlUtNFhMVkstR2tScFlUbEctN1dNNTBuR0hBVVVLcU9hZmxNbUtBVVc5YXg?oc=5",
+      "published": "2026-12-08T15:24:11+09:00",
+      "snippet": "K뷰티 수출 성장판 미국으로 이동... 수출 성공 공식도 변화 [K뷰티 수출 지형 진단②] 시장경제신문",
+      "query": "K뷰티",
+      "duplicates": 10,
+      "category": "수출·해외",
+      "relevance": 14,
+      "companies": []
+    },
+    {
+      "title": "LG생활건강, 유산균 엑소좀 활용 피부 세포 구조 회복 과정 세계 최초 시각화",
+      "source": "기계신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKZTcwZmlQU0l5bWdMVGluNWxHUzZsLV9lcUNvZzJoQ282Z3hWLXByanpOU3ZMc3ZHSmhzdnQ4eXliTVRDaEQxSEJlSUdtdmdFbWlETFdZV1lZY3N1NDN1ZVFrMDNfdw?oc=5",
+      "published": "2026-12-08T10:52:45+09:00",
+      "snippet": "LG생활건강, 유산균 엑소좀 활용 피부 세포 구조 회복 과정 세계 최초 시각화 기계신문",
+      "query": "LG생활건강 뷰티",
+      "duplicates": 11,
+      "category": "원료·부자재",
+      "relevance": 13,
+      "companies": [
+        "LG생활건강"
+      ]
+    },
+    {
+      "title": "콜마그룹, 2027년 임원인사 단행…해외총괄 박상용 사장 승진",
+      "source": "한스경제",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94Z1U3MnlxNXk0dl8tdUoxbzdMQ0lKUXh1bmlGanZKeTFxWU1jYjJRWWw1TFFQMEJmTUowaVQwMk5ySlAxb0NYaHgzdU1SVHY5NDZtQXh3Ry1pLThHRk5YWmIzWC0xc1FjWnhDNFJmVdIBb0FVX3lxTE94Z1U3MnlxNXk0dl8tdUoxbzdMQ0lKUXh1bmlGanZKeTFxWU1jYjJRWWw1TFFQMEJmTUowaVQwMk5ySlAxb0NYaHgzdU1SVHY5NDZtQXh3Ry1pLThHRk5YWmIzWC0xc1FjWnhDNFJmVQ?oc=5",
+      "published": "2026-12-08T10:10:16+09:00",
+      "snippet": "콜마그룹, 2027년 임원인사 단행…해외총괄 박상용 사장 승진 한스경제",
+      "query": "한국콜마",
+      "duplicates": 11,
+      "category": "수출·해외",
+      "relevance": 13,
+      "companies": []
+    },
+    {
+      "title": "콜마그룹 2027년 정기 임원인사…박상용 한국콜마 부문장ㆍ송근석 HK이노엔 R&D총괄 사장 승진",
+      "source": "대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85UFFOZzFtNTdzWndGVzQwRlJBTmdneXdlWUFMTWpZYnBOdFcxeEs3QXlpOTBmdVFjdng3NEk4Y1VnU2dtc0dydTNoa3Y3NUNhX05WMlZNQkhsc0h4NzFqUlBSc212aWdaLTNVMngtbzloNzQ?oc=5",
+      "published": "2026-12-08T09:01:01+09:00",
+      "snippet": "콜마그룹 2027년 정기 임원인사…박상용 한국콜마 부문장ㆍ송근석 HK이노엔 R&D총괄 사장 승진 대한경제",
+      "query": "한국콜마",
+      "duplicates": 12,
+      "category": "ODM·OEM",
+      "relevance": 13,
+      "companies": [
+        "한국콜마"
+      ]
+    },
+    {
+      "title": "콜마그룹, 박상용·송근석 사장 승진…해외 총괄·신약개발 책임자 중용",
+      "source": "인더스트리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHNHJmREFsTFZVRTVQWTVKLWdPVm00aTUyOENKM0dRd29FWmJnS2FqanBhc1RxeFVpbDFpSl9Lam1BX1YxaWw3bk5ReHBlM0oxQ1hOVnZqWTNFd1NzQW80cF9JX1FOX3VldDROOFFrYTBVQQ?oc=5",
+      "published": "2026-12-08T11:27:45+09:00",
+      "snippet": "콜마그룹, 박상용·송근석 사장 승진…해외 총괄·신약개발 책임자 중용 인더스트리뉴스",
+      "query": "한국콜마",
+      "duplicates": 10,
+      "category": "수출·해외",
+      "relevance": 12,
+      "companies": []
+    },
+    {
+      "title": "K-뷰티, 미용용품 특허등록 세계 1위... 용기·뷰티 디바이스 기술력 입증",
+      "source": "코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxR0xBbzFCVE9UM2dJazUxMy1GbHJHWHNOTzBtOUJkeWFQMUNkUkdIa1RCVlpZQlN5d1cxNVFBd1NLaW05U0JxTXZkTlIzZU1QOEZ1QUx4c1ZVUnh0NndySThZaFMtQQ?oc=5",
+      "published": "2026-12-08T13:38:36+09:00",
+      "snippet": "K-뷰티, 미용용품 특허등록 세계 1위... 용기·뷰티 디바이스 기술력 입증 코스인코리아닷컴",
+      "query": "K뷰티",
+      "duplicates": 8,
+      "category": "원료·부자재",
+      "relevance": 10,
+      "companies": []
+    },
+    {
+      "title": "실리콘투, 8억불 수출의 탑...2억불탑이 2년만에 8억불탑으로",
+      "source": "스마트투데이",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EN05iSE1mbnhxUXFVSXd1V0R6ajg4OFBlcmU1d21xME9kRmYyLTcwRXlxMHFWcVVJOGpxMVRVLTJxWEFiSVhGQS1fNHFzVmtVc0xSOEVuNFNOaEZMYjAw?oc=5",
+      "published": "2026-12-08T10:55:00+09:00",
+      "snippet": "실리콘투, 8억불 수출의 탑...2억불탑이 2년만에 8억불탑으로 스마트투데이",
+      "query": "K뷰티",
+      "duplicates": 6,
+      "category": "수출·해외",
+      "relevance": 9,
+      "companies": [
+        "실리콘투"
+      ]
+    },
+    {
+      "title": "[메디큐브] 에이피알 메디큐브, 국내 약국 유통망 확대로 K뷰티 소비 접점 다각화",
+      "source": "에이피알 공식 블로그",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TVkZUbzNSUEZBZnVnWGVyU3dNTTN6OGhDaUl0MkdKb2Z0YjNSWW9EM2ZXemlwX1BtQWZQM1AtY19VQUEzNThLQTJDRS1oUlN3Y18tenBVRlp2bmEx?oc=5",
+      "published": "2026-12-08T08:23:28+09:00",
+      "snippet": "[메디큐브] 에이피알 메디큐브, 국내 약국 유통망 확대로 K뷰티 소비 접점 다각화 에이피알 공식 블로그",
+      "query": "K뷰티",
+      "duplicates": 7,
+      "category": "유통·채널",
+      "relevance": 9,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "실리콘투, K뷰티 해외 유통망 확대…2년 만에 수출의 탑 2억불서 8억불로",
+      "source": "이코노미사이언스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52Nm1zeGQxVHRmMUVqc2pQNVF1QWdQT1dLWXVhTTkzTU5DLWFWZEJHdVJyNDZlQnpKV1FTajhCQUpmRVVpRGdQbnZEcWZmNi1uWlhNd2hvOW8wb1dOVnNTeWlaVDgyZ1lfR3FaUWFSRQ?oc=5",
+      "published": "2026-12-08T14:06:57+09:00",
+      "snippet": "실리콘투, K뷰티 해외 유통망 확대…2년 만에 수출의 탑 2억불서 8억불로 이코노미사이언스",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "수출·해외",
+      "relevance": 8,
+      "companies": [
+        "실리콘투"
+      ]
+    },
+    {
+      "title": "콜마그룹, 박상용 부문장·송근석 대표 사장 승진…글로벌·R&D 전진 배치",
+      "source": "톱데일리",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6ekpJRHZwR29vd2VUQ1o3VWpBd0R6M2pyb25xRXFrcHVYWXFwTENjazhJU3JyQmJVSWp6SHlVN1ZyZVhfWEZYcEY4SVVpdzA?oc=5",
+      "published": "2026-12-08T10:23:00+09:00",
+      "snippet": "콜마그룹, 박상용 부문장·송근석 대표 사장 승진…글로벌·R&D 전진 배치 톱데일리",
+      "query": "한국콜마",
+      "duplicates": 8,
+      "category": "기타",
+      "relevance": 8,
+      "companies": []
+    },
+    {
+      "title": "[심층분석] 알리바바닷컴, AI 기반 글로벌 소싱으로 한국 중소기업 유럽 수출 지원…K-뷰티 제조 경쟁력의 해외시장 확장 가능성은",
+      "source": "뉴스밸류",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wZXJjQ0R6S0tEWUMxa0EwTWlBSEp6amZUQ1R5TjBWeHIxTk42dzV6T0pFdXBsQ2JRMTlNUkt2WWZ0cXFIdkxWUlVZNDFXdzMxaVVuV3FCOUg2TC01dWNoclU1eHo2RFdzOHc?oc=5",
+      "published": "2026-12-08T10:00:00+09:00",
+      "snippet": "[심층분석] 알리바바닷컴, AI 기반 글로벌 소싱으로 한국 중소기업 유럽 수출 지원…K-뷰티 제조 경쟁력의 해외시장 확장 가능성은 뉴스밸류",
+      "query": "화장품 수출",
+      "duplicates": 2,
+      "category": "수출·해외",
+      "relevance": 8,
+      "companies": []
+    },
+    {
+      "title": "1억불에서 8억불로... 수출의 탑, K뷰티 위상 바뀌었다 [최기자의 뷰티 인사이드]",
+      "source": "시장경제신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SQUpZZXdESGNxaTFZOHJQZXExWS1YaExabm9VNFZqaURtUG1JSGx1RVBHSi12TDNkd1BkcWg0N29IZXNpQUNyQXFqdEltRTYxNHVmOWhZcV9RTHNZV2tqU0dFTDdWRE1mWGNnUEFpMDE?oc=5",
+      "published": "2026-12-07T20:55:25+09:00",
+      "snippet": "1억불에서 8억불로... 수출의 탑, K뷰티 위상 바뀌었다 [최기자의 뷰티 인사이드] 시장경제신문",
+      "query": "K뷰티",
+      "duplicates": 6,
+      "category": "수출·해외",
+      "relevance": 8,
+      "companies": []
+    },
+    {
+      "title": "달바, '1억불 수출의 탑' 수상... 하반기 일본·아세안·유럽·북미 주요 이커머스 '1위'",
+      "source": "www.cncnews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1BwYnRUVlVhQ1ZldU15dzZkck8tOEpaSTVXelpERVBmTVl6Q2N0MHlBN0t6Tlluejk5d1dJY2tjdFFxcFg2M2pKUWlpM2x2VmRBTHhkOHZKd0xMNUt4TFJUdl9taXlsVmd3TjlxSHhTTF9wWXF0ejM2VUNnQzB6amZGTTBPQl9s?oc=5",
+      "published": "2026-12-07T20:13:50+09:00",
+      "snippet": "달바, '1억불 수출의 탑' 수상... 하반기 일본·아세안·유럽·북미 주요 이커머스 '1위' www.cncnews.co.kr",
+      "query": "화장품 수출",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 8,
+      "companies": [
+        "달바"
+      ]
+    },
+    {
+      "title": "주가로 읽는 K-뷰티 대표주: 외국인 강한 수급에 주가 동반 상승",
+      "source": "뷰티경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ta3d1UXhzQ0UxS0M2OW9qNmFYTDIxckRnTWpfM1RwYkpZLXlTYUM5YjZZX2ppZ2Q3bV9JS1R0Q0ZueV9RbzctVG5VeGp6WlFpSXZ4S0h3Zk1ZV3JtU3d6UHJBdWxNNVR1ZEE?oc=5",
+      "published": "2026-12-07T19:33:11+09:00",
+      "snippet": "주가로 읽는 K-뷰티 대표주: 외국인 강한 수급에 주가 동반 상승 뷰티경제",
+      "query": "K뷰티",
+      "duplicates": 4,
+      "category": "주가·시황",
+      "relevance": 8,
+      "companies": []
+    },
+    {
+      "title": "제조 파트너 넘어 ‘K뷰티 핵심 플랫폼’으로…코스맥스, 시총·실적 ‘새 이정표’",
+      "source": "한국금융신문",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00Y3haMWhvSDg2SlRlOC1GazhuMFhBMkhtQTBSMG9xXzdaVTB1Ty1sM284LXJnUDFock5BN0VLVmFRWU1qYzRDUFdsZExsV1NkMUVaZ2MtYlJBZUZ5Zk80NHBXbXg1VEZFTzdTNVRMWVgxazlXN29zdWN0RFg?oc=5",
+      "published": "2026-12-08T11:42:15+09:00",
+      "snippet": "제조 파트너 넘어 ‘K뷰티 핵심 플랫폼’으로…코스맥스, 시총·실적 ‘새 이정표’ 한국금융신문",
+      "query": "K뷰티",
+      "duplicates": 5,
+      "category": "실적·공시",
+      "relevance": 7,
+      "companies": [
+        "코스맥스"
+      ]
+    },
+    {
+      "title": "제네셀, 日 재생의료 기술로 K-뷰티 공략…‘셀앤레브’ 내년 3월 출시",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX0lZWTZKejdHMDc5c2I1R3FvMzdkVWsyNndVSi01bkhjUC1COWpVcEZuMEJTX1A0dGs3QUZXQkVNbEFYaGdPejJVVkZCTE94bUdLWGtJQlpxUGxtSDd2Y1RVOHBqM2RzXy13dDFkekRrck5aVU81TFMtMDlVQ0ZJaQ?oc=5",
+      "published": "2026-12-08T10:48:02+09:00",
+      "snippet": "제네셀, 日 재생의료 기술로 K-뷰티 공략…‘셀앤레브’ 내년 3월 출시 이데일리",
+      "query": "K뷰티",
+      "duplicates": 5,
+      "category": "브랜드",
+      "relevance": 7,
+      "companies": []
+    },
+    {
+      "title": "암참·서울경제진흥원, ‘2026 K-뷰티포럼’ 공동 개최…미국 진출 전략 논의",
+      "source": "코리아포스트 한글판",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DNk9hb0pIOGx2ai1sdFZwckZTd2N5TFp3S3lrRlF4M3RvNHoybzhpQmhaYWFmZVlmSGVIYkNOOUlaR29kWVZvRUF1QmRmZzJrNHdiTlRGMjZJbFZZYTU3M3Y5MC1hY0w3TThoM0xn?oc=5",
+      "published": "2026-12-08T16:53:31+09:00",
+      "snippet": "암참·서울경제진흥원, ‘2026 K-뷰티포럼’ 공동 개최…미국 진출 전략 논의 코리아포스트 한글판",
+      "query": "K뷰티",
+      "duplicates": 2,
+      "category": "수출·해외",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "콜마그룹, 박상용·송근석 사장 승진…기술 인재 11명 발탁",
+      "source": "스포츠서울",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FYzNGdWo5T3prN3FPQlFvRDk1TXpiUzNFZ0RBc0QwUFppdy1XTjQ2Ri1xVmt5RGpacEJnOXFWaFhheWJFanJPaFFNeEItYjRNUXcyZ0xHclY?oc=5",
+      "published": "2026-12-08T16:41:33+09:00",
+      "snippet": "콜마그룹, 박상용·송근석 사장 승진…기술 인재 11명 발탁 스포츠서울",
+      "query": "한국콜마",
+      "duplicates": 6,
+      "category": "기타",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "[리스트업] 63th '무역의 날' 주요 수상자 … \"수출 1조 달러 시대 연 주역들\"",
+      "source": "이코노미톡뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CcG9qSmJLWUlDQnJEb3VpcWt2cjJYUFFWcS1PRXYtNi1pYjBvVXhTbWxMcXVxSmJxdlNGdE9MZWpTcVFyZlI5OFpoaldXYVhzN05PbmFCT3RpY2FjNnZ3Z3FkTGFTd3k2UUYwLS13?oc=5",
+      "published": "2026-12-08T16:18:36+09:00",
+      "snippet": "[리스트업] 63th '무역의 날' 주요 수상자 … \"수출 1조 달러 시대 연 주역들\" 이코노미톡뉴스",
+      "query": "화장품 산업",
+      "duplicates": 2,
+      "category": "수출·해외",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "아모레퍼시픽 그룹, 미국 아마존 블랙프라이데이 역대 최대 실적…더마·헤어케어 약진",
+      "source": "오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiV2ZtQ1lfRU94dW5sb2g2cThzUXg2Tl9CcEFnbzdlcURicVJ5VVYyRFF4SGI0SjdISEN1ZW1BNVBIQnBtYWNyc0ZLVWpPampKcWFRc1UwZ1llaUNBRGU4c2cwM25OTmNtcjR2ZmpBemF2Tlk?oc=5",
+      "published": "2026-12-08T12:51:02+09:00",
+      "snippet": "아모레퍼시픽 그룹, 미국 아마존 블랙프라이데이 역대 최대 실적…더마·헤어케어 약진 오늘경제",
+      "query": "LG생활건강 뷰티",
+      "duplicates": 4,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "라보페, ‘편한가’와 약국 유통 채널 확대 본격화",
+      "source": "주간신문씨엠엔",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ETDFCZm16akI1aV9ySGJmR2dqQ3RZaV82MnA4dGFNZm10eWx6X283VUpRTkpBMDVVN3Q3MnotZFFqRjNrV25ackRXV1ZZR0dxaVhQc21fQ0VpNTdfYlhhdjlDRlZ0eTBEYUFN?oc=5",
+      "published": "2026-12-08T11:55:00+09:00",
+      "snippet": "라보페, ‘편한가’와 약국 유통 채널 확대 본격화 주간신문씨엠엔",
+      "query": "화장품 산업",
+      "duplicates": 2,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "콜마그룹, 2027년 정기 임원인사 단행… R&D·기술 인재 등 총 22명 전진 배치",
+      "source": "코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqVHkxQjFienpZTWEwLVZuTk55VV9EX2pDY051WlRwQW81SWVFSEVNUzl5dXNrZHpQY0wwczgyQ2xJWFhUWkRHRGxUS1lKTzRWeEhUOU5XRFFiY3dQMnlQT2tn?oc=5",
+      "published": "2026-12-08T11:14:56+09:00",
+      "snippet": "콜마그룹, 2027년 정기 임원인사 단행… R&D·기술 인재 등 총 22명 전진 배치 코스인코리아닷컴",
+      "query": "한국콜마",
+      "duplicates": 6,
+      "category": "기타",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "수출기업 해외인증 상담·취득 지원 한곳으로… 2027년 1월 지원센터 출범",
+      "source": "코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yRzVBbC1adDJ3am14ZU5vRGVrcEZqYkFqRERjUmNuSXZVeU1KNjFNQTNpdDNzck1fcUZ4Rm5oQW9mcklvbjlsY21ZNVFZRUQxSnk3R2JsNlo4VktTNHlFSHdmTl8tdw?oc=5",
+      "published": "2026-12-08T10:46:34+09:00",
+      "snippet": "수출기업 해외인증 상담·취득 지원 한곳으로… 2027년 1월 지원센터 출범 코스인코리아닷컴",
+      "query": "화장품 산업",
+      "duplicates": 2,
+      "category": "수출·해외",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "에이피알, 코스트코 이어 '약국'까지…유통 채널 넓힌다",
+      "source": "신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rTHZEd2hkTzdNV21mdURqOVRKWmdCN2dkSEZJN1h1WUFPWE1VRE5MVFpMcXlCQk84X2c3S1o2cEtsbmgtOHVVdjZtUHloVTVBM2VrNU8wdlN3b2x1QThBNGx1dE96cTFQTXliczh5SDA?oc=5",
+      "published": "2026-12-08T10:40:47+09:00",
+      "snippet": "에이피알, 코스트코 이어 '약국'까지…유통 채널 넓힌다 신아일보",
+      "query": "에이피알 뷰티",
+      "duplicates": 0,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "코스랩코리아, 뷰티 브랜드 립틴트 OEM·ODM 확대",
+      "source": "코스모닝",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZWjNFV3hmZWJSU2h2ZURLa1J6RG56UHphVWU1U09SaU1NLURsdXNOQ18tMklIT25rZVdsTlQtM0JvQjAwOWZzRDdHZEc4dnNoM3Z1Y25HLUg0dTJLSjhWRlVfUQ?oc=5",
+      "published": "2026-12-08T10:33:52+09:00",
+      "snippet": "코스랩코리아, 뷰티 브랜드 립틴트 OEM·ODM 확대 코스모닝",
+      "query": "화장품 산업",
+      "duplicates": 2,
+      "category": "ODM·OEM",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "에이피알, ‘로즈마리 PDRN’ 헤어케어 신제품 2종 美 아마존 출시",
+      "source": "서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85d2g5aGdoamo1eldHNFZPQzRFRTNjYU1SNDgwbkN0cHVoeHFTZUNwZVI2STh3X0FsdjAyY2ZSeHBHZkJ1RS1fNHAwc25ldHZyaHZFNWZaNXZmWW9aaWJuU29MMFI?oc=5",
+      "published": "2026-12-08T10:19:38+09:00",
+      "snippet": "에이피알, ‘로즈마리 PDRN’ 헤어케어 신제품 2종 美 아마존 출시 서울경제TV",
+      "query": "에이피알 뷰티",
+      "duplicates": 1,
+      "category": "브랜드",
+      "relevance": 6,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "마이쮸가 올리브영에, 스팸이 무신사에…이종 협업에 빠진 유통가 [똑똑! 스마슈머]",
+      "source": "서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEMTdYZDl1MFM1SHh3U2VwUzZidDgyQ0s4a2xNa0FMNm5tM1FEUEExTktFRlR6VkRyWko1ZUdkdDdmSzdwX0ZxZkthbzh3Rkl5RFHSAVNBVV95cUxPckxWblZyYjNPd01hTnJFdWxuWjdTWERlXzI1dm5MV1VHSkdQYUFnREpRb1ZMTUtIV3oyVGpscjBVWkQ1QnRoWFZEeFJKMXZ1NFhsWQ?oc=5",
+      "published": "2026-12-08T06:25:00+09:00",
+      "snippet": "마이쮸가 올리브영에, 스팸이 무신사에…이종 협업에 빠진 유통가 [똑똑! 스마슈머] 서울경제",
+      "query": "올리브영 화장품",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "'금탑에 3억불까지' 코스맥스 34년 ODM의 결실",
+      "source": "코스모닝",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yWnFoTU4zdHRCT2tkT01CaUwwWVl6bTdXaGFucFBfblZ0ckVKbXVoRGt4Z0FKajFFanN3MDBfNFZNTXhwZm5kMkMxSmR4UW5pZmR1TXZ4bDdhMWo0blBzeGZiWQ?oc=5",
+      "published": "2026-12-07T18:29:56+09:00",
+      "snippet": "'금탑에 3억불까지' 코스맥스 34년 ODM의 결실 코스모닝",
+      "query": "화장품 산업",
+      "duplicates": 3,
+      "category": "ODM·OEM",
+      "relevance": 6,
+      "companies": [
+        "코스맥스"
+      ]
+    },
+    {
+      "title": "아모레퍼시픽, 美 아마존 블프 실적 신기록…더마·헤어케어가 견인",
+      "source": "미래경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fRlkzRm9lVVpYSjVTWDlTa3BoN3FBU3pXOWw4dlRtWjlwdTVxQ2tDTnMzd0xzcnhJZmkyTk1CeERWdkY1U1lCUlhfVmxEaVhlMVl5cGh6NWt2T1RVOHZ0NzJmUW5BVnM1NFZIcQ?oc=5",
+      "published": "2026-12-08T15:20:38+09:00",
+      "snippet": "아모레퍼시픽, 美 아마존 블프 실적 신기록…더마·헤어케어가 견인 미래경제",
+      "query": "뷰티 산업 실적",
+      "duplicates": 3,
+      "category": "유통·채널",
+      "relevance": 5,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "LG생건, 피부 세포 기능 회복 가능성 확인…더후 스킨케어에 접목",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qQlN5UEZ6SFNFZUc4SW5XakxEa0ktdVdrQzJxMDkzQ3Z6VjU3UWtUenZkc2pjTS0ySjJFcVhhdEppcTQyZDJoNEdvQW4xN3JsWjB0bXA2cTZkOVlI?oc=5",
+      "published": "2026-12-08T13:47:00+09:00",
+      "snippet": "LG생건, 피부 세포 기능 회복 가능성 확인…더후 스킨케어에 접목 뉴스핌",
+      "query": "LG생활건강 뷰티",
+      "duplicates": 3,
+      "category": "브랜드",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "[민주 유통가] 에이피알·아모레퍼시픽·LG생활건강",
+      "source": "민주신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVUgxXzdDM3R2YVVpQ2lhNk40SXdSM2hXR0pJZFpoaGpjanJqVFYtQ1Z5SkpyR2ZCOUhKYnR0SVgyNEVTV09CSkNQQWs1N0lMVUZVclp5UTZhLVVxU2NrTDVNMFkybWQ1dlRF0gFrQVVfeXFMTjJVSDFfN0MzdHZhVWlDaWE2TjRJd1IzaFdHSklkWmhoamNqcmpUVi1DVnlKSnJHZkI5SEpidHRJWDI0RVNXT0JKQ1BBazU3SUxVRlVyWnlRNmEtVXFTY2tMNU0wWTJtZDV2VEU?oc=5",
+      "published": "2026-12-08T13:27:30+09:00",
+      "snippet": "[민주 유통가] 에이피알·아모레퍼시픽·LG생활건강 민주신문",
+      "query": "아모레퍼시픽",
+      "duplicates": 2,
+      "category": "브랜드",
+      "relevance": 5,
+      "companies": [
+        "아모레퍼시픽",
+        "LG생활건강",
+        "에이피알"
+      ]
+    },
+    {
+      "title": "대구한의대, 중국 웨이하이서 ‘K-뷰티 글로벌 현장교육’",
+      "source": "중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ETUVjOVZpWmR4V3YzUkxleVVBV0ZiRjZ1VGtzTHdpRUZucVZpNm14NFBleGRwbXdHUWxxNzN3Y0stZzB2R1Nlb0Q5WU5SdXJzOVRmeTlR?oc=5",
+      "published": "2026-12-08T10:59:00+09:00",
+      "snippet": "대구한의대, 중국 웨이하이서 ‘K-뷰티 글로벌 현장교육’ 중앙일보",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "수출·해외",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "가이드웨이, 시리즈벤처스 시드 투자 유치…K뷰티 북미 수출 확대",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3MFBMbEE4d1pSeUdwSENhb2RTcTBuYmJSMXE4Zk9ZZG1nZG5wZXZNYUNWS3p5VWMyUVZpV1poRHhXV2loZGliaURXbXJYWThqR0NnN0ZvNG13R0xmQ1dhV01MbWk0Mlg1UFHSAW9BVV95cUxOT3JWTTdsdkVtWFVBUXN3aHpuLW02bHlRRTJmRGx4QTdPbWVSeHZDLUpNYTNCaWFMQzkzZ01SUHFIT2dQeV9FbVpXelpUYUttYzU1SVdYZDRETV9iZGlSUDZaSFhCMjFkOFRoMlhmSkE?oc=5",
+      "published": "2026-12-08T10:56:17+09:00",
+      "snippet": "가이드웨이, 시리즈벤처스 시드 투자 유치…K뷰티 북미 수출 확대 머니투데이",
+      "query": "K뷰티",
+      "duplicates": 1,
+      "category": "수출·해외",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "[유통·뷰티]아모레퍼시픽 그룹, 미국 아마존 블랙프라이데이 역대 최대 실적/애슐리퀸즈 ‘잠실 롯데캐슬점’, 리뉴얼 6일 만에 방문객 1만 명 육박",
+      "source": "웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Rd21aVGplbFQyaXJKdENMWm1VREljY2N3S0JCYzN2RWFieGxNRUpULWNyNmNDVFpjRUhYeDRrdUZmMjd1dlpaWXhDWjJINERISVE2cFM1NFVNT3dCRm1lbzB1enZaNTF1a19zZDJxeVlsdw?oc=5",
+      "published": "2026-12-08T10:30:00+09:00",
+      "snippet": "[유통·뷰티]아모레퍼시픽 그룹, 미국 아마존 블랙프라이데이 역대 최대 실적/애슐리퀸즈 ‘잠실 롯데캐슬점’, 리뉴얼 6일 만에 방문객 1만 명 육박 웹이코노미",
+      "query": "뷰티 산업 실적",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 5,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "연구개발 × 엔지니어링= 수율 극대화... ‘원료 국산화 사업’에 청신호",
+      "source": "코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxV1ZLUXFPUGNSdkxYOUJQX3pqdTFrZWNNTDBiZ0tOdm9DdFg0WUQxdktXeHpaMFRLWkpJY0IweDdvcVpFVnhibG9QOVRqM29ZcXZYVUJNS1ZWN3ByMHIwdmxJQQ?oc=5",
+      "published": "2026-12-08T10:27:00+09:00",
+      "snippet": "연구개발 × 엔지니어링= 수율 극대화... ‘원료 국산화 사업’에 청신호 코스인코리아닷컴",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "원료·부자재",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "공장이 브랜드를 앞질렀다 — 중동 자본이 K뷰티 ODM 제조 기반에 베팅한 이유",
+      "source": "얼리어답터뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5TGRhamlaNjRGSmI4Vnp1b3p5TnRBOE5uV0NpdDlyZnZnRG9tT1lDVHdBenZUdDVxcUJQQmUtOUR2QTd3Z1pna19B?oc=5",
+      "published": "2026-12-08T01:21:12+09:00",
+      "snippet": "공장이 브랜드를 앞질렀다 — 중동 자본이 K뷰티 ODM 제조 기반에 베팅한 이유 얼리어답터뉴스",
+      "query": "K뷰티",
+      "duplicates": 1,
+      "category": "ODM·OEM",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "국산 화장품 원료 산업 경쟁력 강화 지원 확대",
+      "source": "주간신문씨엠엔",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nNnRYLTZLTWRVYnF6VkFpN00xZE9hamYwTWJBbERoVzRWVG9tZERiSjhCM2VXWC1tOVdvS0l2Q1NqdWRqYVdRdXNfbFBUMWdqWEpRQ1U1Q0pHQ0MtbXZhZUpNOUxWbDE2QVRZ?oc=5",
+      "published": "2026-12-07T23:35:53+09:00",
+      "snippet": "국산 화장품 원료 산업 경쟁력 강화 지원 확대 주간신문씨엠엔",
+      "query": "화장품 산업",
+      "duplicates": 3,
+      "category": "원료·부자재",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "일리윤, 거칠고 건조한 부위 집중 보습 '울트라 리페어 우레아 멜팅 밤' 출시",
+      "source": "Amorepacific",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82eUN5TTFYNm1pTWRkTVRZV3l3R3JVYWZSS0ZLZE5uUC1obWszdTVBUHRGWVhhY04xT0VzekpMdHBFbUFZWV83c0VrRHl0ZkZsQ2hKeE92d2xPNnBmejBuOGxDWQ?oc=5",
+      "published": "2026-12-07T18:52:05+09:00",
+      "snippet": "일리윤, 거칠고 건조한 부위 집중 보습 '울트라 리페어 우레아 멜팅 밤' 출시 Amorepacific",
+      "query": "아모레퍼시픽",
+      "duplicates": 3,
+      "category": "브랜드",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "대한화장품산업연구원, 제8차 규제 세미나서 中·日 등 4개국 화장품 수출 실무 점검",
+      "source": "코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xUlhtWmRvVkVoT1FPUmxpekhPX3BNWkY1SXJXU2RiQ0xOTGtfb29KSXRTaTBWUURnYUpZeHh5eXRReGxKbEZvTzZNNVpxdmVqbi01Sk4xWFEtNUl2czFlbG5iMA?oc=5",
+      "published": "2026-12-07T18:11:35+09:00",
+      "snippet": "대한화장품산업연구원, 제8차 규제 세미나서 中·日 등 4개국 화장품 수출 실무 점검 코스인코리아닷컴",
+      "query": "화장품 산업",
+      "duplicates": 3,
+      "category": "수출·해외",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "에이피알 | 닥터멜락신 인수로 멀티브랜드 전환, 수익성 개선이 관건",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1l1QnlDN21CcTRCWmRfRVVtOFpFSGZ1Znl4d0NPQi1oNzhGSVp0OXlDOG4tWDFZT2IwZFVhbUtoQjFONUJ2U3VaN2tnQnFZS1luWUNwakdkYUloakIzY2UwNnVCc1Q5X3RBT2pjdTJOcEQxRjdxSUpmYVBJcVUzTGhQUHZLbGNJ?oc=5",
+      "published": "2026-12-08T16:43:00+09:00",
+      "snippet": "에이피알 | 닥터멜락신 인수로 멀티브랜드 전환, 수익성 개선이 관건 네이버 프리미엄콘텐츠",
+      "query": "화장품 브랜드사 실적",
+      "duplicates": 1,
+      "category": "브랜드",
+      "relevance": 4,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "셀리맥스, 일본·호주·유럽 아마존서 판매 순위 기록",
+      "source": "공감신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YYlRJeXlHeXk3Ti1rcXQ0Y0Z0ZVh5QmFVSGtHaDUxUXpHbFZvUVZjNDZLMEhXZkxlTjg0U09qeGNaMTMxbmdzNFdHVzBYMkpWWWVUN094SUVmdTZmVUF5ZUdfTVREVmxZ?oc=5",
+      "published": "2026-12-08T16:40:00+09:00",
+      "snippet": "셀리맥스, 일본·호주·유럽 아마존서 판매 순위 기록 공감신문",
+      "query": "뷰티 산업 실적",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "화장품 | 11월 수출 53% 급증, 2027년 ODM 증설 효과가 관건",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUk9MQlhEWklwa1FLczRHWUhRcXhIZFpUZEkyaXhNV29VdHVPYjREcDJiemdUM1ZfZ042amRhZ3dqM0hYd2pnWE9EZFhvWllZTzQxcDJHa0VRaHFGOVkzdGZKd0JwTGliSDBKSnNROXpFZkp1NU1PckozYkUtWjdlbEdPdUpoV2VO?oc=5",
+      "published": "2026-12-08T15:09:00+09:00",
+      "snippet": "화장품 | 11월 수출 53% 급증, 2027년 ODM 증설 효과가 관건 네이버 프리미엄콘텐츠",
+      "query": "화장품 수출",
+      "duplicates": 0,
+      "category": "ODM·OEM",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "[유통 포커스] K뷰티 수출 두 달 연속 50%↑…연말 특수에 美 매장까지 뚫었다",
+      "source": "뉴시안",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EY1dBTnNPX1Z4bXhHSEJRM3hpY29IMXZ3dW1HMmFGWGFPMlNMZldvOFQ5S1JPemlJOHdFZHJfbkpfRTExeml1M1g5elp0cGxoQ04tWVl1ZlU5ZU9sX21WMFBVVDRiZ082cW5RcQ?oc=5",
+      "published": "2026-12-08T14:10:15+09:00",
+      "snippet": "[유통 포커스] K뷰티 수출 두 달 연속 50%↑…연말 특수에 美 매장까지 뚫었다 뉴시안",
+      "query": "K뷰티",
+      "duplicates": 2,
+      "category": "유통·채널",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "콜마그룹, ‘연우 구원투수’ 박상용·‘케이캡 주역’ 송근석 사장 승진",
+      "source": "메트로신문",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmTEdLcE9rd1M3czNZV0VQNG9laXp0TG9mbFhSNTFkWmhuYW42YWUzVENBMHVSUmdDVFJ2bFB6al9udGVVWm1yTm14ZTVvWVg3VzZJa3JZVU9GT3VIWUdFQg?oc=5",
+      "published": "2026-12-08T13:49:16+09:00",
+      "snippet": "콜마그룹, ‘연우 구원투수’ 박상용·‘케이캡 주역’ 송근석 사장 승진 메트로신문",
+      "query": "한국콜마",
+      "duplicates": 3,
+      "category": "원료·부자재",
+      "relevance": 4,
+      "companies": [
+        "연우"
+      ]
+    },
+    {
+      "title": "이민법인 대양, ‘AMCHAM-SBA K-Beauty Forum 2026’서 미국 진출 전략 공유",
+      "source": "세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRQ1ZJbjJNajlheVAtdGtPSmdMSmIwYW5qZGtkdkYyM1R2UlVZY3EtMGZlQ2s4WXlRak1TU1lneVh1NERYZkp1OElLVlFOa1FUSVhyZ3NOa3LSAVRBVV95cUxNVGJQNzgyNDFuVzFTSHFFZldyM3lLdFZ0QmJ1blRWcEVEeG84N1lQYUs4V2hxekhSc0NHREtZTXZtdW8xaFFjV0ZiQnI4QkVBdG1sQkQ?oc=5",
+      "published": "2026-12-08T13:40:41+09:00",
+      "snippet": "이민법인 대양, ‘AMCHAM-SBA K-Beauty Forum 2026’서 미국 진출 전략 공유 세계일보",
+      "query": "K뷰티",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "SEONN, 유럽 출시 4개월 만에 500만 개 수출…한국으로 역상륙",
+      "source": "세계비즈",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4N0hKbl9jWmJoMFRwdTBCbmRRd0cyc21DM1gwa2lVa3FJb0tNZDZEaUZLM1FvLVBudDRULXFlNGRjTDN1SC1ZQWxmSl9lNzFJZ000VjhmMXN3QQ?oc=5",
+      "published": "2026-12-08T13:33:41+09:00",
+      "snippet": "SEONN, 유럽 출시 4개월 만에 500만 개 수출…한국으로 역상륙 세계비즈",
+      "query": "화장품 수출",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "K뷰티가 주목한 '약국'의 재발견…화장품 유통 지형이 바뀐다",
+      "source": "약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NcjhKY3o3R0kzVi01emg2U0JSLTZiYmtGcG1WVWg1d2hZTWwySlNKZmRSMW9VOHhvOGJsWWVxT3lyc2xURGZWejBTaC1rMmVlWU5POEd3SzB2MVoyamxraGZvRmRIb3BRSlQwRA?oc=5",
+      "published": "2026-12-08T12:00:00+09:00",
+      "snippet": "K뷰티가 주목한 '약국'의 재발견…화장품 유통 지형이 바뀐다 약사공론",
+      "query": "K뷰티",
+      "duplicates": 2,
+      "category": "유통·채널",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "더마 코스메틱 브랜드 수디, `제63회 무역의 날` 수출의 탑 수상",
+      "source": "마이데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0MFZrYnpIN28yMHN3X1JtTnZNR2l1LVpieWo5TGplUUp5U0RxMHVRaFdwbWVDQXpUOUV4R0tZOGpjY2RaZzRSWEFSa3Z4bGZaOFQ1Z3kyejhyekZza2I3SA?oc=5",
+      "published": "2026-12-08T11:23:24+09:00",
+      "snippet": "더마 코스메틱 브랜드 수디, `제63회 무역의 날` 수출의 탑 수상 마이데일리",
+      "query": "화장품 수출",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "헤어·더마로 뻗은 K-뷰티…아모레퍼시픽, 美 아마존 최대 매출",
+      "source": "열린뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUlpsdU4zUnJMNWxKdmJMQk1Mc3llY3BfaUpHSVRfTmV5VWF5QW1fVU40QmU3YjF6Q3hjSUdyZm5TLURXdkdNNGp0QkpPQjVNX2hxZW9mU21FNTBfekpQUXhRM3F2dw?oc=5",
+      "published": "2026-12-08T10:52:27+09:00",
+      "snippet": "헤어·더마로 뻗은 K-뷰티…아모레퍼시픽, 美 아마존 최대 매출 열린뉴스통신",
+      "query": "K뷰티",
+      "duplicates": 2,
+      "category": "유통·채널",
+      "relevance": 4,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "K-푸드 수출 발목 잡던 해외 규제…식약처가 정보 푼다",
+      "source": "식약일보",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1YVWI0UkU2QXBjLVRnMzhLeDZpTTBDZksxQVczQklJckFWN2c2eTR4a3Z2dXI0S3ZRRmlTeHBBWHI?oc=5",
+      "published": "2026-12-08T10:52:00+09:00",
+      "snippet": "K-푸드 수출 발목 잡던 해외 규제…식약처가 정보 푼다 식약일보",
+      "query": "화장품 수출",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "파마리서치, 수출 1억달러 첫 돌파…브랜드 경쟁력도 인정",
+      "source": "PRESS9",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hV0lCUmJIRkxDMlZqSVVJak9jem95NlYteVVoNnowcFVKOE8xZHo2MFRoM2QxNk00bWJ0Sl8xWlFud1YzOVdIR09EQmdXQVB1NTR6bVQzaDlDZ2RzMUZxOERVVnRqdw?oc=5",
+      "published": "2026-12-08T10:51:23+09:00",
+      "snippet": "파마리서치, 수출 1억달러 첫 돌파…브랜드 경쟁력도 인정 PRESS9",
+      "query": "화장품 수출",
+      "duplicates": 2,
+      "category": "브랜드",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "아모레 美 아마존 행사 매출…K뷰티 판매 경쟁 지속",
+      "source": "라이센스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iWnlMVnBJR0Y5V2FwY2VfTmkwQlVKdnJ1QkZuMXQ5enYwOEl0bDZyMnBOQ1RMOTgxblRBSnk5OW5ONUxCX2ZmMkFOaUVramFHNHlRbFctSjBKTXJBbktXTWdmcy1ka25PeldZ?oc=5",
+      "published": "2026-12-08T10:50:29+09:00",
+      "snippet": "아모레 美 아마존 행사 매출…K뷰티 판매 경쟁 지속 라이센스뉴스",
+      "query": "K뷰티",
+      "duplicates": 2,
+      "category": "유통·채널",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "제네셀, ‘셀앤레브’ 공개…K-뷰티 시장 진출 본격화",
+      "source": "약업신문",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05RlE2Q1dQajRKZy1aM0pPbVYzRzVfQm84Smh5eE1UVWFYV0laTTlEMzl0eTh1aUg1SFlYM2pDczg3M1k2LUFkOXRFWGlNRjFmRW11WV9GT1NuZ0NXcFRJWkJMY0pnVjZ0LWJKZGc2dHFTdlhmcWdj?oc=5",
+      "published": "2026-12-08T10:28:00+09:00",
+      "snippet": "제네셀, ‘셀앤레브’ 공개…K-뷰티 시장 진출 본격화 약업신문",
+      "query": "K뷰티",
+      "duplicates": 2,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "콜마그룹, 해외사업·신약개발 수장 교체…성장 전략에 힘 싣는다",
+      "source": "스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfbDBwU1Y4Y1ZVRlZDZ084Q1Z5aGdkaFd2bXkzYmJYTVZkM2ZLQ0RiUjBhNVlyQkNiQmxzN2FUa2dKdktmbzhMekRtNVpRNS1KckxoUGh4d2Y5XzlVNG03V0E0eXFrN0pYcnpYMlNHY0wtd0x1UVpz0gF3QVVfeXFMUF9sMHBTVjhjVlVGVkNnTzhDVnloZ2RoV3ZteTNiYlhNVmQzZktDRGJSMGE1WXJCQ2JCbHM3YVRrZ0p2S2ZvOEx6RG01WlE1LUpyTGhQaHh3ZjlfOVU0bTdXQTR5cWs3SlhyelgyU0djTC13THVRWnM?oc=5",
+      "published": "2026-12-08T10:25:40+09:00",
+      "snippet": "콜마그룹, 해외사업·신약개발 수장 교체…성장 전략에 힘 싣는다 스트레이트뉴스",
+      "query": "한국콜마",
+      "duplicates": 2,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "최현규 한국콜마 대표 아들",
+      "source": "코스모닝",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tVHRSd3VyRlVQb0xJYkR5S3dLY3pHZ3B5S0Ewd2psTFVobU5wRjBfa0s2SGdqVUhsTFdXZWlkbWt3aV9La2V3ekRJa1B5ZWlyNF9iNnpCaThWellWWENRZWJkRQ?oc=5",
+      "published": "2026-12-08T09:58:03+09:00",
+      "snippet": "최현규 한국콜마 대표 아들 코스모닝",
+      "query": "화장품 산업",
+      "duplicates": 3,
+      "category": "ODM·OEM",
+      "relevance": 4,
+      "companies": [
+        "한국콜마"
+      ]
+    },
+    {
+      "title": "북미 공략·신약 개발에 힘 싣는 콜마그룹 … 박상용·송근석 사장 승진",
+      "source": "뉴데일리 경제",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbDFnMXlDMWNUQ2VoNjljUU85SlVMTUpjdTB0WHVPN3FKWVVSNHEyQ2hwN2Z1aWpzamxQRTF0VlRSR1FPM0JPUEpWMFZSdzc4TnlFOXRxdHJpUk95cm5jZVp6ejByRmVOb0JDOEVOZmZkVHVLMWtnY2tUUTNENkFzadIBgAFBVV95cUxPbDFnMXlDMWNUQ2VoNjljUU85SlVMTUpjdTB0WHVPN3FKWVVSNHEyQ2hwN2Z1aWpzamxQRTF0VlRSR1FPM0JPUEpWMFZSdzc4TnlFOXRxdHJpUk95cm5jZVp6ejByRmVOb0JDOEVOZmZkVHVLMWtnY2tUUTNENkFzaQ?oc=5",
+      "published": "2026-12-08T08:56:00+09:00",
+      "snippet": "북미 공략·신약 개발에 힘 싣는 콜마그룹 … 박상용·송근석 사장 승진 뉴데일리 경제",
+      "query": "한국콜마",
+      "duplicates": 2,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "한국콜마 해외총괄 박상용 사장 승진...HK이노엔 송근석 대표이사 사장 승진",
+      "source": "스마트투데이",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85RWhoRm5VZmRNQklxNU9qUl9rWVppV053ZG1xVjV0Mk10d182T3NtWWpEajA3MnNVQjVaTGZyLWpDdGE5OHVMQmtocTlhd2NxMURjcGZtTm5SN3pWcHJ3?oc=5",
+      "published": "2026-12-08T08:41:00+09:00",
+      "snippet": "한국콜마 해외총괄 박상용 사장 승진...HK이노엔 송근석 대표이사 사장 승진 스마트투데이",
+      "query": "한국콜마",
+      "duplicates": 2,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": [
+        "한국콜마"
+      ]
+    },
+    {
+      "title": "H&A파마켐, 화장품 핵심 제형 기술 미국·일본 특허 등록",
+      "source": "THE K BEAUTY SCIENCE",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZdmZ2QWYtc0ZQc0VVREFzXzVXRmxESThQdlMzUmYwci1COXVJaVBJTmtWaDA5MEQtU2VVUS1neFM3SURvQ0YyV0RfaVJaX29WWDVCNUdoZ080OXVlOFNWMzhGeWZMUmtzMXc?oc=5",
+      "published": "2026-12-08T08:37:07+09:00",
+      "snippet": "H&A파마켐, 화장품 핵심 제형 기술 미국·일본 특허 등록 THE K BEAUTY SCIENCE",
+      "query": "화장품 원료 기업",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "화장품 넘어 미용기기로⋯ K뷰티, 45조 디바이스 시장 잡는다",
+      "source": "브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QUXl5ajBsbFA1dlc2bmVZaHFxVGFqNXFYRmJyOUpBNkx0VFdhMlNWc29BZ3dDS2hoNWxYQms0Ynk3RWY3R0d2MTVXZUdCc0tUMkctQVhfM3Q3Zw?oc=5",
+      "published": "2026-12-08T06:01:00+09:00",
+      "snippet": "화장품 넘어 미용기기로⋯ K뷰티, 45조 디바이스 시장 잡는다 브릿지경제",
+      "query": "K뷰티",
+      "duplicates": 2,
+      "category": "원료·부자재",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "\"한때 잘 나갔는데\"⋯아모레 뷰티브랜드사, 해외에서 돌파구 찾을까",
+      "source": "아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpYkEwS0lTbktZYVYxaUlObFV5a2YzSy1DNk9pSWhRaS1ONS1IRHd1Yi0zTFN5eUFlc3Rid2lSMUxTUTd5YkdYUjFDNA?oc=5",
+      "published": "2026-12-08T06:00:00+09:00",
+      "snippet": "\"한때 잘 나갔는데\"⋯아모레 뷰티브랜드사, 해외에서 돌파구 찾을까 아이뉴스24",
+      "query": "화장품 브랜드사 실적",
+      "duplicates": 2,
+      "category": "브랜드",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "[애널리스트의 마켓뷰]K뷰티 성장, 이제 ODM과 부자재 산업으로",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmWmNJUVA5NENmUE85SmNTWFRVU2VVMHZMQ2VqbXd4MEc5VTdqSlE2eTdla0ZNTzY4eUJpNUlraVlaMU5mcmQ0N3NZeUtJRDltYVNKSVIzbk93cDZVcy1WRFR1WGtvV0c3anZXaWJIY3VySy1nSEHSAWZBVV95cUxNb1JyTG12RHhCTUE1QzAzTmtOV2NyTk1SVTk2S2J5TU5CWXRzb1RYcjZMdFpvekNqNURoS1F3Z1c4MjhrQ1hld0FPZ016Qzl0RC1Md3hWdXp2ZGhXZVg4MmhNa1JLTGc?oc=5",
+      "published": "2026-12-08T00:30:00+09:00",
+      "snippet": "[애널리스트의 마켓뷰]K뷰티 성장, 이제 ODM과 부자재 산업으로 동아일보",
+      "query": "K뷰티",
+      "duplicates": 2,
+      "category": "ODM·OEM",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "유씨엘, 지식재산처 '직무발명보상 우수기업' 인증 획득",
+      "source": "뷰티경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FR1c2Y3NDN2NHQ2EzZF9wQ3VWY1pwRWdROEI4ZFl6M3ZFLXFLajIwWldIbG1oNmRNSDhCQ0Fwc292UkwwaGFydDRfOW8xdmtKdEZrUWlOa2cxc3RoLWRfaXlEUDJqbVFLNHc?oc=5",
+      "published": "2026-12-07T19:47:32+09:00",
+      "snippet": "유씨엘, 지식재산처 '직무발명보상 우수기업' 인증 획득 뷰티경제",
+      "query": "뷰티 산업 실적",
+      "duplicates": 2,
+      "category": "규제·정책",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "여자야, ‘줄기세포 가슴크림’ 리뉴얼 출시",
+      "source": "주간신문씨엠엔",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzaFM1VlVpdW05VGhpUTVMWGZMM0pCRTZxb2sxOTVlZjRJejJ3TTBLYzVWNWZfV25JQVNhenBKX0tOR0hWcW9nZ1lpMDFrUWY5UG1taFVGak0xYXdrOU92ZU11NTRMbXAyWFBj?oc=5",
+      "published": "2026-12-07T18:16:50+09:00",
+      "snippet": "여자야, ‘줄기세포 가슴크림’ 리뉴얼 출시 주간신문씨엠엔",
+      "query": "화장품 수출",
+      "duplicates": 0,
+      "category": "브랜드",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "현지 유통망 뚫었더니…K뷰티, 中서 회복 신호",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NRDM4ZzJOaXVqSy03TllPWEc4NmQtdmtIaVdRemtGLW95SnlBWDZieG03b3RwMUk1UzM1TnUtb2Y1eXVSdmIzZlN6elE4bTlxX0JFbFp3bUQ5Zw?oc=5",
+      "published": "2026-12-07T17:55:39+09:00",
+      "snippet": "현지 유통망 뚫었더니…K뷰티, 中서 회복 신호 한국경제",
+      "query": "K뷰티",
+      "duplicates": 2,
+      "category": "유통·채널",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "[이슈] 코스맥스 이경수 회장 '같이 꾼 꿈' 34년'…금탑과 훈장으로 피어나",
+      "source": "오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rTEozdy1QVEZ1UktndkxRdElMOTZnSUhjczV2ZkJxSWVkclpWdThndGVwVFpPRzhFWEZzWnBYU0t3TG8tV1NVbzJCZGR1by1uUEpuZTRKaktRQktVcGxPVnFES3RJdFgxckRQQmctd1I0b2c?oc=5",
+      "published": "2026-12-08T16:45:39+09:00",
+      "snippet": "[이슈] 코스맥스 이경수 회장 '같이 꾼 꿈' 34년'…금탑과 훈장으로 피어나 오늘경제",
+      "query": "화장품 산업",
+      "duplicates": 2,
+      "category": "ODM·OEM",
+      "relevance": 3,
+      "companies": [
+        "코스맥스"
+      ]
+    },
+    {
+      "title": "파마리서치, 첫 '1억불 수출의 탑' 수상…리쥬란 경쟁력 입증",
+      "source": "신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96NzZ3aWZiZGowZjVvaFRrS1lxU09KUHlWaHY2cFpaemlpRDk3cjdLV1ItZFFYOUZKRDVuY3Z2R3ZjMmxGbUIzakxILThsUWhFV0w3aHRqRk9wd19UeFhlUU8tTnhNTEFmSUZCVjgya0g?oc=5",
+      "published": "2026-12-08T16:36:39+09:00",
+      "snippet": "파마리서치, 첫 '1억불 수출의 탑' 수상…리쥬란 경쟁력 입증 신아일보",
+      "query": "화장품 수출",
+      "duplicates": 1,
+      "category": "수출·해외",
+      "relevance": 3,
+      "companies": []
+    },
+    {
+      "title": "한국콜마, 현장 인재로 경쟁력 강화…정기 인사 단행",
+      "source": "신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuVGUzYTR2U0Y4Q2hRVldCYnU4dF9tOEZiNi1pWHNYUTVValdUUURrZWYtVmR3aTQ1WjJtWm9ibG5MdHFBeE04M3FRajk0eDViX3h2QXRUNDRPckNUc2llTlpkNEhyQ2NSZUV3ZTZ6RE0?oc=5",
+      "published": "2026-12-08T15:52:12+09:00",
+      "snippet": "한국콜마, 현장 인재로 경쟁력 강화…정기 인사 단행 신아일보",
+      "query": "한국콜마",
+      "duplicates": 2,
+      "category": "ODM·OEM",
+      "relevance": 3,
+      "companies": [
+        "한국콜마"
+      ]
+    },
+    {
+      "title": "경성대, 화장품·뷰티·바이오 국제학술대회 개최… 산학연 협력 확대",
+      "source": "브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40MzdVRTFvcDNsTmZIRkRnRFB2Ujk0Vy12M3Fuc2duazRrcVAydUFldDZRWC1uUDBkZmJDd0NyVWI1bFJmQTlzZTI5Ym5QLXRZXzB3XzhZSWxadw?oc=5",
+      "published": "2026-12-08T15:39:00+09:00",
+      "snippet": "경성대, 화장품·뷰티·바이오 국제학술대회 개최… 산학연 협력 확대 브릿지경제",
+      "query": "화장품 산업",
+      "duplicates": 3,
+      "category": "기타",
+      "relevance": 3,
+      "companies": []
+    },
+    {
+      "title": "코스맥스, 인도 사무소 법인 전환…현지 화장품 수주 본격화",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Z1IzUHdpNlBGZ3Awam1VS3lNMXAwY2trcGF0NE1wbjNUeVdKX3p1cy1NdGhRVVprNGx5VUpYNV81SFp6alZYang1VHo3MklrQ3BKTmtYRkR0QVRKZndN?oc=5",
+      "published": "2026-12-08T15:30:14+09:00",
+      "snippet": "코스맥스, 인도 사무소 법인 전환…현지 화장품 수주 본격화 뉴스1",
+      "query": "코스맥스",
+      "duplicates": 0,
+      "category": "ODM·OEM",
+      "relevance": 3,
+      "companies": [
+        "코스맥스"
+      ]
+    },
+    {
+      "title": "스킨케어 넘은 ‘더마·헤어’ 쌍끌이… 美 아마존 점령한 K-뷰티의 진화",
+      "source": "저스트 이코노믹스",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fNXU3MklPVTF0NGdmNWJDNE11czN6UlVtT29GdTNFZnJKRlNxVERVYjJtbVB6Z3RSeEVXcjduS2JLSHBfY1FUTGxBaWVPVktxSUhhZThsQ1VzNW1DbGYw?oc=5",
+      "published": "2026-12-08T15:21:00+09:00",
+      "snippet": "스킨케어 넘은 ‘더마·헤어’ 쌍끌이… 美 아마존 점령한 K-뷰티의 진화 저스트 이코노믹스",
+      "query": "K뷰티",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 3,
+      "companies": []
+    },
+    {
+      "title": "실리콘투 명품 플랫폼 이어 캐나다 화장품 사업도 적신호, 김성운 북미 오프라인 확장 순탄찮다",
+      "source": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqa01uMWduOGlqZmNwcy1JNnhiLWJJSTUxS1kyQ2ZXN3RCaHRCd0tidGZZXzFVMXlZX2JJU29rRjZSUU9tWEVTcnlkaGZCenZvZ3RDN1IwLXBhNWJzeGY2OXB1NFpIMkFoLURVakJlaDNZVmM?oc=5",
+      "published": "2026-12-08T15:08:01+09:00",
+      "snippet": "실리콘투 명품 플랫폼 이어 캐나다 화장품 사업도 적신호, 김성운 북미 오프라인 확장 순탄찮다 비즈니스포스트",
+      "query": "실리콘투",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 3,
+      "companies": [
+        "실리콘투"
+      ]
+    },
+    {
+      "title": "리만코리아, ‘7천만 불 수출의 탑’…22개국에 K-뷰티 알린다",
+      "source": "공감신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hdlVhRzluWGptS1ZTcVQySGdOeVcwdjR2Um5WelpVZ1N0T3FsUmp2bzlwU0tGX0R5TjFpdi1FMnRzNVd3emtGVmVlMEVtSXZuZzhoMVJVckVOUzBxX0U5ckxBQ2IwM0pf?oc=5",
+      "published": "2026-12-08T13:38:35+09:00",
+      "snippet": "리만코리아, ‘7천만 불 수출의 탑’…22개국에 K-뷰티 알린다 공감신문",
+      "query": "K뷰티",
+      "duplicates": 1,
+      "category": "수출·해외",
+      "relevance": 3,
+      "companies": []
+    },
+    {
+      "title": "아모레퍼시픽, 美 아마존서 K뷰티 저력 입증… 블프 매출 역대 최대",
+      "source": "Korea IT Times",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MWi1KSkl0Z21Hc09YTHJscWh0WnNhcFlESDlHdUhWZDZXTjdpV3lmLXRkcWhNc2dKY0JaRy1PeGxjS2dUVlNsOGRubHRob0V1elJJNGRtd3c2MEloNmNwY0R6cjdOZVV6VGVTVFZPaw?oc=5",
+      "published": "2026-12-08T13:23:01+09:00",
+      "snippet": "아모레퍼시픽, 美 아마존서 K뷰티 저력 입증… 블프 매출 역대 최대 Korea IT Times",
+      "query": "아모레퍼시픽",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 3,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "[똑똑한케어] 에이피알 메디큐브, 로레알 프로페셔널, 아모레퍼시픽그룹, 아이소이, 몽클로스, LG생활건강, 리만코리아, 엘로리아",
+      "source": "에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnOEhlN3hFWkptVHdJNUJnTm1rQ3dXbF9MTy15VXNnby1VM0ZxUTdKdERtWUxTSGl6VzNpcXp5RG1tWTkwZDBPd2h5T3JpSlBvZkdETFdIVDV0WG9sWEs0aTktdw?oc=5",
+      "published": "2026-12-08T13:00:00+09:00",
+      "snippet": "[똑똑한케어] 에이피알 메디큐브, 로레알 프로페셔널, 아모레퍼시픽그룹, 아이소이, 몽클로스, LG생활건강, 리만코리아, 엘로리아 에너지경제신문",
+      "query": "아모레퍼시픽",
+      "duplicates": 0,
+      "category": "브랜드",
+      "relevance": 3,
+      "companies": [
+        "아모레퍼시픽",
+        "LG생활건강",
+        "에이피알"
+      ]
+    }
+  ]
+}
