@@ -1,0 +1,1093 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T16:19:05.234616+09:00",
+  "total": 80,
+  "counts": {
+    "수출·해외": 22,
+    "유통·채널": 37,
+    "원료·부자재": 3,
+    "브랜드": 7,
+    "ODM·OEM": 3,
+    "주가·시황": 1,
+    "실적·공시": 2,
+    "기타": 5
+  },
+  "briefing": null,
+  "failed_feeds": [],
+  "articles": [
+    {
+      "title": "LG생활건강 VDL·글린트, 일본 뷰티 어워즈 2년 연속 수상…색조 제품 경쟁력 입증",
+      "source": "이코노미사이언스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVTS04YzhRSUhON2VNYXRFRDB6cFczc05rc0tteDBmcWRVcF9weTVmMUdUNzJ0STFENVowVV9nQ21ZUlFXTE5BQ2NBRkl1cHZzdFMzOU4tc1JMcWczTXlaeU9rbElCMUp5M252M1gtaw?oc=5",
+      "published": "2026-12-09T14:31:48+09:00",
+      "snippet": "LG생활건강 VDL·글린트, 일본 뷰티 어워즈 2년 연속 수상…색조 제품 경쟁력 입증 이코노미사이언스",
+      "query": "LG생활건강 뷰티",
+      "duplicates": 23,
+      "category": "수출·해외",
+      "relevance": 25,
+      "companies": [
+        "LG생활건강"
+      ]
+    },
+    {
+      "title": "'무신사 vs 올리브영' 신경전...K뷰티 성장에 유통 플랫폼 경쟁 격화",
+      "source": "뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8teWFjSklCczljUFZWS0x0Wng5T2F2VjQwUHRFcHUtUmRhQkxwN1cxRHowbUt2dWVxd2hDQ0FEeURTQU5PWHVYWW0zU3FTR1RTdHp2eGZLY3VyZVY4Ync?oc=5",
+      "published": "2026-12-09T14:17:00+09:00",
+      "snippet": "'무신사 vs 올리브영' 신경전...K뷰티 성장에 유통 플랫폼 경쟁 격화 뉴스투데이",
+      "query": "K뷰티",
+      "duplicates": 15,
+      "category": "유통·채널",
+      "relevance": 20,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "화장품신문 (Beautynury.com) :: K-뷰티 원료, '식물 스토리'만으론 부족하다",
+      "source": "뷰티누리",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ydHlDZENxV3JxbU5WU29SU2c3QmFvVlV6eFlYYUZvUzhwak1ZVDdVUzBoUjlYRkFTQWp3ajFRVWVYd0JFTGRGNWhOTzNkVkNRUE55N0k3Z18tQktoNk5ob0NBY1lKRE1r?oc=5",
+      "published": "2026-12-09T06:00:00+09:00",
+      "snippet": "화장품신문 (Beautynury.com) :: K-뷰티 원료, '식물 스토리'만으론 부족하다 뷰티누리",
+      "query": "K뷰티",
+      "duplicates": 17,
+      "category": "원료·부자재",
+      "relevance": 19,
+      "companies": []
+    },
+    {
+      "title": "에이피 뷰티, ‘프라임 리저브 오일 인 젤 클렌저’ 출시...3단계 제형으로 클렌징 차별화",
+      "source": "팝콘뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52SXNkRDlXWHlOdHlMUFRGSGxZdUZxajk5NFpqSFp4YmR0SlQ5NV9WQW5ySU5RdWlFLTFMQkN4T0ZRbDhCWVJ1TVRET2psV3NIODJWdzNUb3dzakJlOUxCZ19xc2dvUDZObzNzRDRKaUxOZ9IBckFVX3lxTE52SXNkRDlXWHlOdHlMUFRGSGxZdUZxajk5NFpqSFp4YmR0SlQ5NV9WQW5ySU5RdWlFLTFMQkN4T0ZRbDhCWVJ1TVRET2psV3NIODJWdzNUb3dzakJlOUxCZ19xc2dvUDZObzNzRDRKaUxOZw?oc=5",
+      "published": "2026-12-09T09:46:58+09:00",
+      "snippet": "에이피 뷰티, ‘프라임 리저브 오일 인 젤 클렌저’ 출시...3단계 제형으로 클렌징 차별화 팝콘뉴스",
+      "query": "아모레퍼시픽",
+      "duplicates": 15,
+      "category": "브랜드",
+      "relevance": 17,
+      "companies": []
+    },
+    {
+      "title": "에이피알 메디큐브, 美·유럽 아마존 블랙프라이데이 흥행...역대 최대 월매출",
+      "source": "팝콘뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oTGFzelVEQkQ2RlRyZjVXUGVLYlRSOWI4V0hGOENKOF9ZODJQRTRocU9kaEE1ckxjdEljQnN5VVFFT0dVRlVka0dNU0Z2VGxKdUp1RUtlelhhMUlDU3BSU0pIOElKTmg3NFZENHV3NTNmQdIBckFVX3lxTE9oTGFzelVEQkQ2RlRyZjVXUGVLYlRSOWI4V0hGOENKOF9ZODJQRTRocU9kaEE1ckxjdEljQnN5VVFFT0dVRlVka0dNU0Z2VGxKdUp1RUtlelhhMUlDU3BSU0pIOElKTmg3NFZENHV3NTNmQQ?oc=5",
+      "published": "2026-12-09T08:48:35+09:00",
+      "snippet": "에이피알 메디큐브, 美·유럽 아마존 블랙프라이데이 흥행...역대 최대 월매출 팝콘뉴스",
+      "query": "에이피알 뷰티",
+      "duplicates": 14,
+      "category": "유통·채널",
+      "relevance": 16,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "올리브영, 무신사 입점 방해 의혹 반박…\"여론몰이로 시장 경쟁 왜곡\"",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wVXR2TjM4alItVDFpaU5tZnpFRHcwU1JqcmlWRkI5Yy1uOXFuaHREQ1BtTlZ3VzMxeVI4Sm1vLTQyQnFtRTJzWjc2NjJnZWp1eXpPWVBqVDgtOTFHRk1J?oc=5",
+      "published": "2026-12-09T13:58:00+09:00",
+      "snippet": "올리브영, 무신사 입점 방해 의혹 반박…\"여론몰이로 시장 경쟁 왜곡\" 뉴스1",
+      "query": "올리브영 화장품",
+      "duplicates": 10,
+      "category": "유통·채널",
+      "relevance": 15,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "[종합] 오프라인 K뷰티 격돌… 무신사·올리브영, 브랜드 입점 놓고 공방",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ta3J3em00bjFvM3FIY2NhVzdtSXJLOGl3a3d6Z1NaaDUtQ2tFRlNyREN6MUJhTVRZUUw5VzlQZmUzc1g2RnhDaXJxbUVyejlRWkZGMjJKbFlQSll4?oc=5",
+      "published": "2026-12-09T15:01:00+09:00",
+      "snippet": "[종합] 오프라인 K뷰티 격돌… 무신사·올리브영, 브랜드 입점 놓고 공방 뉴스핌",
+      "query": "K뷰티",
+      "duplicates": 9,
+      "category": "유통·채널",
+      "relevance": 14,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "무신사 vs 올리브영, 뷰티브랜드 입점 두고 정면 충돌…법정공방 예고",
+      "source": "인베스트조선",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEVGdFeDh0cmttMnZxZnpadThsVlB1b041SmhpQ0FEc2YtUDhZR21Ja1RVWTczajNlM2h5b2pITVdwSURVMnRpNmhOZTNJUG5rNFh2SmhMN24yTmhXa1JPMzVuMjE4eERqSHFZeHpFcy1VUQ?oc=5",
+      "published": "2026-12-09T13:26:00+09:00",
+      "snippet": "무신사 vs 올리브영, 뷰티브랜드 입점 두고 정면 충돌…법정공방 예고 인베스트조선",
+      "query": "올리브영 화장품",
+      "duplicates": 8,
+      "category": "유통·채널",
+      "relevance": 13,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "미국·일본 넘어 이번엔 인도다…K-뷰티 영토 확장에 한국콜마·코스맥스 '花色도네'",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkRacnJPWERjT29oelZkaUxYT1otRU1hMDF6Y191eHpyd1FXMEhQTXVWSVNDdXNobkl1WUJPdTlZdFB0MU8yeDlnaXRBNlc1OFlWcEFERjFNZGFLNk0yM1oyaFlMVGRTT2lLbFdkbjIxOElteklv0gF3QVVfeXFMUHVKRFpyck9YRGNPb2h6VmRpTFhPWi1FTWEwMXpjX3V4enJ3UVcwSFBNdVZJU0N1c2huSXVZQk91OVl0UHQxTzJ4OWdpdEE2VzU4WVZwQURGMU1kYUs2TTIzWjJoWUxUZFNPaUtsV2RuMjE4SW16SW8?oc=5",
+      "published": "2026-12-09T13:21:52+09:00",
+      "snippet": "미국·일본 넘어 이번엔 인도다…K-뷰티 영토 확장에 한국콜마·코스맥스 '花色도네' 핀포인트뉴스",
+      "query": "K뷰티",
+      "duplicates": 9,
+      "category": "수출·해외",
+      "relevance": 13,
+      "companies": [
+        "코스맥스",
+        "한국콜마"
+      ]
+    },
+    {
+      "title": "한국콜마 박상용·HK이노엔 송근석 사장 승진…글로벌 사업·신약 개발 속도",
+      "source": "서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sczB2a3pPYldielFIM3E1elQ4dWdPX0w1akVUU1dHdzdHQ3ZwWGJXM091cXYtX0MxLWxVM25JMXJ5d3hfaDRNOFJkVnQyelI1LUHSAVNBVV95cUxPQm5XYmxvQVpSZTdZR1JkV0haTkpwT0Zpam1PZnVWZmIyV05KRWxRM2ctVkoxbmtrVzZXVF9PZHZvNzVWcUtEMG1rUmF6R19JWWlBbw?oc=5",
+      "published": "2026-12-08T17:16:03+09:00",
+      "snippet": "한국콜마 박상용·HK이노엔 송근석 사장 승진…글로벌 사업·신약 개발 속도 서울경제",
+      "query": "한국콜마",
+      "duplicates": 12,
+      "category": "ODM·OEM",
+      "relevance": 13,
+      "companies": [
+        "한국콜마"
+      ]
+    },
+    {
+      "title": "무신사, CJ올리브영에 내용증명…\"입점 방해, 공정한 경쟁 환경 조성해야\"",
+      "source": "뉴스포스트",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HMFhXaDJHX0R0RmFoRmxrMWZBS19TMlExeG1HelplaUczeTdsX2hmS1VjOUNBSW0xd2tlRlRWdkwwc3VwUTNlT2p3TEY0dnR4ZFRqUDBEeXg0aVMzMEhTM3o2SEdOT2VF?oc=5",
+      "published": "2026-12-09T16:12:31+09:00",
+      "snippet": "무신사, CJ올리브영에 내용증명…\"입점 방해, 공정한 경쟁 환경 조성해야\" 뉴스포스트",
+      "query": "올리브영 화장품",
+      "duplicates": 6,
+      "category": "유통·채널",
+      "relevance": 11,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "K뷰티 유통 경쟁 격화···무신사 “입점 방해” 올리브영 “사실무근”",
+      "source": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tcFZITkFFeG5uWXd4NjliVldGWE9vM3dPTnFBc1lSeXp2YThRMWhqM1UtQ04wUGRvWWFPMlpHUlpMbVNvelQtS3N3OHZiUW5JblVrNTdmdVpFQQ?oc=5",
+      "published": "2026-12-09T14:05:00+09:00",
+      "snippet": "K뷰티 유통 경쟁 격화···무신사 “입점 방해” 올리브영 “사실무근” 경향신문",
+      "query": "K뷰티",
+      "duplicates": 4,
+      "category": "유통·채널",
+      "relevance": 11,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "무신사 “올리브영, 브랜드 입점 방해 정황”…올리브영 “왜곡에 유감”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XdWNpRGprZ0lQY21KeFF5QTZVNVVVY21nTE12VGxlR3g2TE42RGNIWWNTdXJtMnptNmswQVJ6SFFEa0xRek5DTzNrV1o3cjkzck5wTFhEYThCZjQ?oc=5",
+      "published": "2026-12-09T13:45:00+09:00",
+      "snippet": "무신사 “올리브영, 브랜드 입점 방해 정황”…올리브영 “왜곡에 유감” KBS 뉴스",
+      "query": "올리브영 화장품",
+      "duplicates": 6,
+      "category": "유통·채널",
+      "relevance": 11,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "이경수 코스맥스 회장, '금탑산업훈장' 수훈…ODM 새 역사 쓰다",
+      "source": "SR타임스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fcVVyU1NnZlVyMF9HZVNVaU5lYzYtQVdPeC13c1NwU3BxVUlhTzZCRkFkd3FrSlk1eTJmNjh1d0Z1dnk4OF9WNFpvZXVhOUtJR3JLZmZTMms0SmhINXh1S3dsTDJSalBm0gFrQVVfeXFMT0lOOXVxQVQ2OWktSVByQU1ETzdtcHJRdWdDU0o3VzZpNGFsMFh3SW9wSXV2bjFPdUZJakpiazhXc1RWdmEyS3J6NjhGY3ZSN29XSUQzaVJjZUktdzc5bHQ1S3F0NlZ3ODRacTQ?oc=5",
+      "published": "2026-12-09T09:29:07+09:00",
+      "snippet": "이경수 코스맥스 회장, '금탑산업훈장' 수훈…ODM 새 역사 쓰다 SR타임스",
+      "query": "화장품 산업",
+      "duplicates": 8,
+      "category": "ODM·OEM",
+      "relevance": 11,
+      "companies": [
+        "코스맥스"
+      ]
+    },
+    {
+      "title": "자생 담수식물 ‘대가래’의 재발견…K-뷰티 천연 미백 소재 가능성 확인",
+      "source": "서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Vd1paamRhc08tRnpvWDhmMXdscW4tOWVjbnlOWVBIZDIxQVBEbURKOHRxQ2RuNTVSNUxtYlByRF9VcUZfeEIwTmpQWEZHMG9qYU50TGFDS2xOdVlqSnRXaWlWVndkWUJ1WXFUaQ?oc=5",
+      "published": "2026-12-09T06:00:45+09:00",
+      "snippet": "자생 담수식물 ‘대가래’의 재발견…K-뷰티 천연 미백 소재 가능성 확인 서울뉴스통신",
+      "query": "K뷰티",
+      "duplicates": 9,
+      "category": "원료·부자재",
+      "relevance": 11,
+      "companies": []
+    },
+    {
+      "title": "“가짜 K-뷰티, 해외서도 꼼짝 마”... 온라인 6만1천 건 차단·UAE 위조 화장품 8천 점 압수",
+      "source": "특허뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rWnlkSzZZWE1WdkQ0MWh5eFBZbGVPQWt4X0RZUkZsUWNVMGJvLUVjTk03NEVxWjdXMXdTLWpXa2pvV3FHV2F1NQ?oc=5",
+      "published": "2026-12-09T14:01:00+09:00",
+      "snippet": "“가짜 K-뷰티, 해외서도 꼼짝 마”... 온라인 6만1천 건 차단·UAE 위조 화장품 8천 점 압수 특허뉴스",
+      "query": "K뷰티",
+      "duplicates": 8,
+      "category": "수출·해외",
+      "relevance": 10,
+      "companies": []
+    },
+    {
+      "title": "무신사 '입점 방해' 내용증명에…CJ올리브영 \"일방적 주장\" 정면 반박",
+      "source": "한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15TVBWMGYtX1Q5eHFQdkhpMHV3ai00OTNRd2VvV29fNGpicF9LNzFKYThQVGljTmUwSHhRc3FBUzY2Ymh3MVhDX2I3eGpWR2lDdEhSbkU4a0d5UGpDR2ZQUF9janBIRWhqcDlB?oc=5",
+      "published": "2026-12-09T13:59:31+09:00",
+      "snippet": "무신사 '입점 방해' 내용증명에…CJ올리브영 \"일방적 주장\" 정면 반박 한스경제",
+      "query": "올리브영 화장품",
+      "duplicates": 5,
+      "category": "유통·채널",
+      "relevance": 10,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "무신사, 올리브영에 ‘입점 방해’ 내용증명…올영 “무책임한 주장” 맞불",
+      "source": "헤럴드경제 미주판",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mT3BKVGJUcTZ5bkxVUmViOVYwWWdZMnlrWFp3SnRRa1RVRkNsSUNOQjFJUUxkbTFLQmd0UmhiQjhTSTNjSF9JLWNTQjE0TlNEOVhzdnFzWTVjd0N3bUVB?oc=5",
+      "published": "2026-12-08T20:58:00+09:00",
+      "snippet": "무신사, 올리브영에 ‘입점 방해’ 내용증명…올영 “무책임한 주장” 맞불 헤럴드경제 미주판",
+      "query": "올리브영 화장품",
+      "duplicates": 5,
+      "category": "유통·채널",
+      "relevance": 10,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "에이피알, 美 아마존 블랙프라이데이 매출 2배 이상 증가·美·유럽 역대 최대 월매출",
+      "source": "코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWaDFnaTRtczVrNTZ2M0JoRGREb3NyMG1LRFhhLThUT3E4Q3U0bUl1MnpVcVBCMjUtTGtHWGlZam5DZzRHYXp1QUxxUmdpMDlCVk1iZndxVmxzLXVZX2FLMw?oc=5",
+      "published": "2026-12-09T12:18:33+09:00",
+      "snippet": "에이피알, 美 아마존 블랙프라이데이 매출 2배 이상 증가·美·유럽 역대 최대 월매출 코스인코리아닷컴",
+      "query": "K뷰티",
+      "duplicates": 7,
+      "category": "유통·채널",
+      "relevance": 9,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "[장중수급포착] 아모레퍼시픽우, 외국인 18일 연속 순매수행진... 주가 +1.61%",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OaW52UGU5SjFaZzdLdWd6dl9hQ0xkb3Zmd3ZqMlVSXzlyZWtGNl9zODVJTTFPNFdkX3RaTF9JM0owZDBuNG5RYzRMeVhkTXhLekw3eURoNEtsVF9X?oc=5",
+      "published": "2026-12-09T10:15:00+09:00",
+      "snippet": "[장중수급포착] 아모레퍼시픽우, 외국인 18일 연속 순매수행진... 주가 +1.61% 뉴스핌",
+      "query": "아모레퍼시픽",
+      "duplicates": 1,
+      "category": "주가·시황",
+      "relevance": 9,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "'K뷰티 수출 숨은 주역' 실리콘투, '8억불 수출의 탑' 수상",
+      "source": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tTFFpQTB3TV9jWDdBTjJuV0I3YlFoQlA2QjI1Z2xBX05zYmVFTk5NX3hoWjJPcFRmbzV0WFE5U24yVGo2VWQwdlZ6R2lhMUZGM2JVU3pHQTQxMDVkMHplWg?oc=5",
+      "published": "2026-12-09T07:53:37+09:00",
+      "snippet": "'K뷰티 수출 숨은 주역' 실리콘투, '8억불 수출의 탑' 수상 아시아경제",
+      "query": "K뷰티",
+      "duplicates": 6,
+      "category": "수출·해외",
+      "relevance": 9,
+      "companies": [
+        "실리콘투"
+      ]
+    },
+    {
+      "title": "에스티비인터네셔널, '300만불 수출의 탑' 수상··· \"K-뷰티 해외 진출 파트너로 도약\"",
+      "source": "소셜타임스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kcUlTam9KZVczOFdSTnQzWGxEeEIwR1IwajFsMmdGT2J5Q1QwNDlzTXRuMEEteEgxbEpSeFlHREdzQ2pvY2lVN0llRGs4VW5nejhhM05xY19UQmJGejJrMEswRTJwLVEtZjFiV0FNNA?oc=5",
+      "published": "2026-12-08T17:02:58+09:00",
+      "snippet": "에스티비인터네셔널, '300만불 수출의 탑' 수상··· \"K-뷰티 해외 진출 파트너로 도약\" 소셜타임스",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "수출·해외",
+      "relevance": 9,
+      "companies": []
+    },
+    {
+      "title": "무신사 내용증명에 올리브영 발끈···K뷰티 입점 경쟁 격화",
+      "source": "뉴스웨이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01a19aeS1yclNaaFBoOTMxeEtYREVzbUdTZEVLTGI3MTJ2RlJLQ05Cd3AtZmJJWjFfczc2dl9iVTBndlNkMzkzZ0hQcWNPZVNiU1I1SFV0bmdISmlnVTFxOHlQc29ueXRRZ2c?oc=5",
+      "published": "2026-12-09T15:24:56+09:00",
+      "snippet": "무신사 내용증명에 올리브영 발끈···K뷰티 입점 경쟁 격화 뉴스웨이",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "유통·채널",
+      "relevance": 8,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "“입점 방해” vs “근거 없는 여론몰이”…무신사·올리브영 정면충돌",
+      "source": "www.dt.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsajJKRG1hWi0zSWpnQ3czcmg5d1pjQ1plS3B4QlVsSXhjM1NDU0VTd080VEhhVkhTdWJQVHFXX2pYT2l3ZDFYbzlUY1VDdw?oc=5",
+      "published": "2026-12-09T14:03:54+09:00",
+      "snippet": "“입점 방해” vs “근거 없는 여론몰이”…무신사·올리브영 정면충돌 www.dt.co.kr",
+      "query": "올리브영 화장품",
+      "duplicates": 3,
+      "category": "유통·채널",
+      "relevance": 8,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "LG생활건강, 일본서 통했다…VDL·글린트 2년 연속 뷰티 어워즈 수상",
+      "source": "리드경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuRnhKcXZGSnQ5eW9zQ1pGQWtLT1pNbURLaGQxeXhjLUZtOXFWTXZyNWF3ZlU2aDlQNGczbXlXaHVDTC1nMjRtUkxLeE56NlJCcjhJa3pUd2NkU094VEZ0TXVnNVhCU1JydDhYRVp3LVI?oc=5",
+      "published": "2026-12-09T09:53:59+09:00",
+      "snippet": "LG생활건강, 일본서 통했다…VDL·글린트 2년 연속 뷰티 어워즈 수상 리드경제",
+      "query": "K뷰티",
+      "duplicates": 6,
+      "category": "수출·해외",
+      "relevance": 8,
+      "companies": [
+        "LG생활건강"
+      ]
+    },
+    {
+      "title": "해피엘앤비, 제63회 무역의 날 ‘천만불 수출의 탑’",
+      "source": "주간신문씨엠엔",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uMFMtV1NyZ0gwTUZ3QXdBbGwzYS1HeVRhM0pOaTNJVUNSdi1hcWh6c2hUODhLTVp4VnZuTFQwMEFiaUlKenBCM0stREVNOHVWbG9CS05kbnNYRnhubFRWOUhMRmVZblFmcjY4?oc=5",
+      "published": "2026-12-09T14:38:57+09:00",
+      "snippet": "해피엘앤비, 제63회 무역의 날 ‘천만불 수출의 탑’ 주간신문씨엠엔",
+      "query": "화장품 수출",
+      "duplicates": 3,
+      "category": "수출·해외",
+      "relevance": 7,
+      "companies": []
+    },
+    {
+      "title": "CJ올리브영-무신사, 갈등 격화...매장 외관 신경전 이어 화장품 '입점 방해' 공방",
+      "source": "소비자가 만드는 신문",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yZlg1YjFqb1JHRTRvd09rN2pqV2ZSTzVQM0tySEhhbEI3NGszRF8yei14RkE3dmJpZjQ5Y1FrVjN1RG8zNXdCSzRudVdhYmRTeVRLMWNtUVk4Y0hsY1hZTXVVMmVXd2d2XzFIal9Bd2hib1k?oc=5",
+      "published": "2026-12-09T14:36:51+09:00",
+      "snippet": "CJ올리브영-무신사, 갈등 격화...매장 외관 신경전 이어 화장품 '입점 방해' 공방 소비자가 만드는 신문",
+      "query": "올리브영 화장품",
+      "duplicates": 2,
+      "category": "유통·채널",
+      "relevance": 7,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "[에이피알] 에이피알, 2025년 매출액 1조 5273억 원-영업이익 3654억 원 4분기 매출액 5476억 원-영업이익 1301억 원 연간 및 분기 최대 실적 경신하며 글로벌 퀀텀 점프 실현",
+      "source": "에이피알 공식 블로그",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ldWppZk9JUXY0X3FlLU53dGVoTExCdjNPQVJ0c1pRRzNlSnJkaktMa2YwUzQtaXBWNHpoeEtOUzNQU2hhVmNrRk4tNA?oc=5",
+      "published": "2026-12-09T13:48:51+09:00",
+      "snippet": "[에이피알] 에이피알, 2025년 매출액 1조 5273억 원-영업이익 3654억 원 4분기 매출액 5476억 원-영업이익 1301억 원 연간 및 분기 최대 실적 경신하며 글로벌 퀀텀 점프 실현 에이피알 공식 블로그",
+      "query": "화장품 브랜드사 실적",
+      "duplicates": 1,
+      "category": "실적·공시",
+      "relevance": 7,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "K뷰티, 일본 ‘큐텐재팬 메가 뷰티 어워즈 2026’ 3회 연속 정상",
+      "source": "물류신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqZnBJLWZ6ckZHQnpEMnBiRlJ4UkhwUkRob1VTa2JZNDlDYUYzcUN5a1F1R3lwSE9ybFdRQ3pNc2ZYWVR2dy1CT1VvLUFIVmFLTWpZNzdZczFXSzh1NjRQVUVlRmpQUlJEbUZR?oc=5",
+      "published": "2026-12-09T13:25:46+09:00",
+      "snippet": "K뷰티, 일본 ‘큐텐재팬 메가 뷰티 어워즈 2026’ 3회 연속 정상 물류신문",
+      "query": "K뷰티",
+      "duplicates": 5,
+      "category": "수출·해외",
+      "relevance": 7,
+      "companies": []
+    },
+    {
+      "title": "\"올리브영 방해에 K뷰티 입점 철회돼\" 무신사, 올리브영 정조준",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONW9qVG1CVlhrZURpTm9fcmdrOGZfQ2swNlRwOXAwQ3YzcTl0WERaVGE3NXlBZW5BZ0dyeTBHZlhQRzBPTnpGZXVkQzR0QVk0ZW5vRmV6TndweGFzWXF6ZTIzSDh1aUFEU192RUR4NGlRckhaQ3p2ZzA2bEE0MTZ2Sw?oc=5",
+      "published": "2026-12-09T11:42:00+09:00",
+      "snippet": "\"올리브영 방해에 K뷰티 입점 철회돼\" 무신사, 올리브영 정조준 이데일리",
+      "query": "K뷰티",
+      "duplicates": 2,
+      "category": "유통·채널",
+      "relevance": 7,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "무신사, CJ올리브영에 내용증명…2년 전 양사협의에도 또 입점 방해 의혹",
+      "source": "한국금융신문",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBad1p1U3ZINVp4RG5fV1NGWmtwZVV6ZmplSm9iWF9la09hbnBYMlZaa083bk1IcUp6cXhVS3kzc0w3X0dUbklndGdkRzF3TUphd3lwUXhwblItRTF3djVGM2pEREpBeGZ5N3dXd2dwdVlkSmZ6YzdRU0RWYzQ?oc=5",
+      "published": "2026-12-09T11:24:18+09:00",
+      "snippet": "무신사, CJ올리브영에 내용증명…2년 전 양사협의에도 또 입점 방해 의혹 한국금융신문",
+      "query": "올리브영 화장품",
+      "duplicates": 2,
+      "category": "유통·채널",
+      "relevance": 7,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "[Weekly 뷰티] 아모레퍼시픽·AP BEAUTY·에이피알·구다이글로벌",
+      "source": "오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yT3FINWlSYTZZaUpJcE1HTFdNU2ZfTk9tY2FTdmVIc1oyc29MRXlIMkRDNFJrNGNXZU9PS2FiWnJZajhESnhnVjB1RDE3Z3dZN0E1bGI1ZHZYUmxFOXVDSmRVRzdUN25LSUNmUHpRRTlKcGs?oc=5",
+      "published": "2026-12-09T10:40:57+09:00",
+      "snippet": "[Weekly 뷰티] 아모레퍼시픽·AP BEAUTY·에이피알·구다이글로벌 오늘경제",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "브랜드",
+      "relevance": 7,
+      "companies": [
+        "아모레퍼시픽",
+        "에이피알"
+      ]
+    },
+    {
+      "title": "[Why] 선크림 하나로 수출탑 셋?… K뷰티 ‘1억불 클럽’의 착시",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZE1sMjhaM0JUZzFDSnRZblBTMDh6eXc0SVpSelctMF91Q0ZtVXF2QjA3MmdZQV9rSTZGTERINFhjUlhjUjF0VU9yUXBlb3hIcGJPNTF3ZDZ2dHJZbXR0dmtTUi12TjRfM1NRdFI5U05TQm96Mzhfd0pjejd5VG9OR3lJeFhad24zS1hGVkYwQUNScG_SAacBQVVfeXFMTXRsZmI5VnYxMWwwU1dFbjRweFo1Yk1ieUszekJXZmdOaWxybDkwbWthWWVVMTZ3TE0wcXRhX1RQZ21hU0NXcmF5WkRORFRFY0c5c1NJY1ZyVXVEcU44QVNId2NkMzR4N1ZzU3d2VURlbHBtSnhBYUl3Tko3bU16dWZPWGhxdHAyb0psdVhyWmxjWnVPVENNa255ZEIxQnpKcGR6amhXeEk?oc=5",
+      "published": "2026-12-09T06:06:18+09:00",
+      "snippet": "[Why] 선크림 하나로 수출탑 셋?… K뷰티 ‘1억불 클럽’의 착시 Chosunbiz",
+      "query": "K뷰티",
+      "duplicates": 5,
+      "category": "수출·해외",
+      "relevance": 7,
+      "companies": []
+    },
+    {
+      "title": "아모레퍼시픽 그룹, 미국 아마존 블랙프라이데이 역대 최대 실적…더마·헤어케어 약진",
+      "source": "Amorepacific",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSW14anZLZFZlSUpaOFNhVDhMMkpTNzBveG41YVhuNW5LR1ZocHd6bzltQ1NxTDZfdjFXWkxEcXJPUjBhMjg4bWF3bWJsU2JtRHE2VWJjQm50aFFHUGxYbWdPMA?oc=5",
+      "published": "2026-12-08T20:25:41+09:00",
+      "snippet": "아모레퍼시픽 그룹, 미국 아마존 블랙프라이데이 역대 최대 실적…더마·헤어케어 약진 Amorepacific",
+      "query": "아모레퍼시픽",
+      "duplicates": 5,
+      "category": "유통·채널",
+      "relevance": 7,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "아모레퍼시픽, 미국 아마존 BFCM 최대 매출…일리윤·미쟝센 약 6배 성장",
+      "source": "안티에이징뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nWXNjS3NicWJFbWlFc0lxcDZYZXFrYXVMOHVDSENqb25YRmxLTnR2Q3ZqZkVIaktXSUZNSGRONUVFNlhqck5MVmJhcDQyM0hDSG9wS0ZzWkk?oc=5",
+      "published": "2026-12-08T20:02:01+09:00",
+      "snippet": "아모레퍼시픽, 미국 아마존 BFCM 최대 매출…일리윤·미쟝센 약 6배 성장 안티에이징뉴스",
+      "query": "아모레퍼시픽",
+      "duplicates": 5,
+      "category": "유통·채널",
+      "relevance": 7,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "인천 청년기업 해외 진출 성과…3년간 수출 300만 달러·투자유치 464억원",
+      "source": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50NVYtRzk5TWlnTlRWczBkMkptWjQzUndWamg3dVhDNG1qeE52Wm1SRWg0Y0Y5Q1llSTZBdTAyUVVfRmNVM2NTZTlmakM0aXNGZHVsWXJfMDZ3QWs?oc=5",
+      "published": "2026-12-08T17:37:13+09:00",
+      "snippet": "인천 청년기업 해외 진출 성과…3년간 수출 300만 달러·투자유치 464억원 경기일보",
+      "query": "화장품 산업",
+      "duplicates": 1,
+      "category": "수출·해외",
+      "relevance": 7,
+      "companies": []
+    },
+    {
+      "title": "뷰티 시장서 맞붙은 무신사·올리브영…‘입점 방해’ 갈등",
+      "source": "시사저널",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85S2pCYUVQZGJvOXlzVnlHeHdUS20yaFFsRnFlbWs1bzdQZEtLbDlpR1hBTGVBUkNrWXdBOGM0b2E2b3BVU0ZobzNIZXZVZlU3X0ltamFOcW95MGZzMXNpbF9ydnFTN0FSeV94Q0pmd9IBc0FVX3lxTE9LcWM1QmhFV3Zpb2hjQTNBRXROUTdtV1FPVjRIUTc0Qzk2QVNPZEJWaDFxcHJQTW50NUxLaEJzYXk0X1BqcERRcUU2TFNIaDdIRExyMGZ6RVZvOVptRkZsWUhyUS0zb2lUcXktQVpTLVpqZHc?oc=5",
+      "published": "2026-12-09T15:34:44+09:00",
+      "snippet": "뷰티 시장서 맞붙은 무신사·올리브영…‘입점 방해’ 갈등 시사저널",
+      "query": "화장품 산업",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "올리브영, 무신사 입점 방해 의혹···K뷰티 키운 '1위의 그늘'",
+      "source": "여성경제신문",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45N2Jyb1lwMmRfZ2NWTm15azQ0TjJuMm5RMVNHbDN4NDJBM3hFSnFZV1hMNmxmSkM4MkVFUUp0VDRvaGp5MF80eGw3MUtTRWREUks0T09MWHVxeU5sSkVydXZIcS13eExCNVV1bGRhakdUeWtyZHdZ0gF3QVVfeXFMTjk3YnJvWXAyZF9nY1ZObXlrNDROMm4yblExU0dsM3g0MkEzeEVKcVlXWEw2bGZKQzgyRUVRSnRUNG9oankwXzR4bDcxS1NFZERSSzRPT0xYdXF5TmxKRXJ1dkhxLXd4TEI1VXVsZGFqR1R5a3Jkd1k?oc=5",
+      "published": "2026-12-09T15:08:33+09:00",
+      "snippet": "올리브영, 무신사 입점 방해 의혹···K뷰티 키운 '1위의 그늘' 여성경제신문",
+      "query": "K뷰티",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "'입점하면 불이익?'…무신사, 올리브영에 '공정경쟁' 내용증명",
+      "source": "조세일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93NEZ6MWZjTHFfTHhNYzU2VXIyN1lmOE1SZ2Z3QzhCemZoZXN0Ym9GbjQtWmhGZHVFZk5DeVJ2NG5yUTRYRXBrTlFNYkZKdTYxT3oyMVRCX1NNVk5LQ1NN?oc=5",
+      "published": "2026-12-09T13:30:48+09:00",
+      "snippet": "'입점하면 불이익?'…무신사, 올리브영에 '공정경쟁' 내용증명 조세일보",
+      "query": "올리브영 화장품",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "무신사 “입점 방해” 주장에 올리브영 “실력으로 증명하라”…K뷰티 대격돌",
+      "source": "쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tZ012MkRDM3pLZ0VDZ09JUjFEdTVCeDgzSU80SEt3X1NoeVZfa1lSaXBvQWJENnhjRnI3ZWlHWGxoLXYwX0JBY2llVHdCY0stalprVUIzdU9UTGZlMEFGRW0xaw?oc=5",
+      "published": "2026-12-09T13:17:34+09:00",
+      "snippet": "무신사 “입점 방해” 주장에 올리브영 “실력으로 증명하라”…K뷰티 대격돌 쿠키뉴스",
+      "query": "K뷰티",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "K-뷰티, 미국·유럽 확장으로 수출 성장 기반 넓혀",
+      "source": "Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmNaRjhnVS1idVBqbWpiOG5haEpyLXBoeW84V2Y1LWFvaWwyVzJzcm9yQVc4UTR5QzlEYmpCbEljOXc1Mjhud3ktV1JGa3dxVkM2bFViMEQ2cUtVTHM4dk9UMVcyMjBLcWtScm9kYzBQc1JoUzh4NUhNalhrOUhablVteDFvZUZ4QWkzeW5FMDdNYWs?oc=5",
+      "published": "2026-12-09T11:56:30+09:00",
+      "snippet": "K-뷰티, 미국·유럽 확장으로 수출 성장 기반 넓혀 Traders Union",
+      "query": "화장품 수출",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "에이피알, 美·유럽 아마존 역대 최대 월매출…K-뷰티 선두 굳힌다",
+      "source": "이코노미트리뷴",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJZm9lYjFXUVVja04zLWFCMkthbXNEcVNuc1B6ekNwX3VyLXhSTk9LWnBzME1Xbk1aR1BKTUpjaHlQVzZBWFpaZlZOZ2R0alMxT1Vrelp3d01vVDQzRmlKS1FBU0VuSF9TWGNBSVVOR3YyOFZTYjgw?oc=5",
+      "published": "2026-12-09T11:40:09+09:00",
+      "snippet": "에이피알, 美·유럽 아마존 역대 최대 월매출…K-뷰티 선두 굳힌다 이코노미트리뷴",
+      "query": "K뷰티",
+      "duplicates": 4,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "에이피알 메디큐브, 미국·유럽 ‘아마존 블랙프라이데이’ 브랜드 영향력·실적 동시 입증",
+      "source": "시사캐스트",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OU1FzamZobjNOWDVjNURkRmFtT1E5TGl1M1c3ZVN3clNmVXlIcWttSVB5N1dmRzJZb2RBb29aSDk4Q2otbW11ZWRRVE8xbVV6ZzJkLXFISlIwNWxKS0pITDFQOENWeXhX?oc=5",
+      "published": "2026-12-09T11:06:17+09:00",
+      "snippet": "에이피알 메디큐브, 미국·유럽 ‘아마존 블랙프라이데이’ 브랜드 영향력·실적 동시 입증 시사캐스트",
+      "query": "뷰티 산업 실적",
+      "duplicates": 2,
+      "category": "수출·해외",
+      "relevance": 6,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "[Q4 전망] \"'역대 최대 실적, 해외 적자 부담' Q3 한국콜마…\"Q4: 글로벌·신약·CAPA' 정조준, 실행형 인사 발탁\"",
+      "source": "이코노미톡뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xQjdvekhyRHdMV2lhZ1dpYzQ4eF9tcm9xZV9xQ2VmdExqc2pOcXlDdkJieFBNSkpaWWtUSFlSeko5dFgxZXhWUjk1MUJMcFNCMHVDYUtGTFQ3QkxBYVlyemRfeXRlZ0pvb1ExMVR3?oc=5",
+      "published": "2026-12-09T11:01:56+09:00",
+      "snippet": "[Q4 전망] \"'역대 최대 실적, 해외 적자 부담' Q3 한국콜마…\"Q4: 글로벌·신약·CAPA' 정조준, 실행형 인사 발탁\" 이코노미톡뉴스",
+      "query": "뷰티 산업 실적",
+      "duplicates": 2,
+      "category": "실적·공시",
+      "relevance": 6,
+      "companies": [
+        "한국콜마"
+      ]
+    },
+    {
+      "title": "무신사, 오프라인 뷰티 입점 방해 정황에 CJ올리브영 내용증명 발송",
+      "source": "테넌트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91T3pPYk1PSVpjcGVYZTFDRnEzZHkzRUR4RTlORlQxRVVYZlVOcmtmOWlpT3B4RFJ3MzRCUF9hMHpYNnBYaFc5eUM4NFI?oc=5",
+      "published": "2026-12-09T10:54:39+09:00",
+      "snippet": "무신사, 오프라인 뷰티 입점 방해 정황에 CJ올리브영 내용증명 발송 테넌트뉴스",
+      "query": "올리브영 화장품",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "“행사 참여 막더니 매장 입점까지 방해”…무신사, 올리브영에 내용증명",
+      "source": "쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWYWhuQnJEY1FGNk8xZUowc2FrYkNlZm5FOUJhb0VXTDRjaWp1Z2hNa3VkMWRTd0hQTkx2YlF1dEl1bXV1NW1zMTVEVTJma0YtQUYySGM1MnZiOFc1dzBVcmppNA?oc=5",
+      "published": "2026-12-09T10:46:51+09:00",
+      "snippet": "“행사 참여 막더니 매장 입점까지 방해”…무신사, 올리브영에 내용증명 쿠키뉴스",
+      "query": "올리브영 화장품",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "에이피알, 메디큐브 국내 약국 입점 확대…12월 중 전국 100여 곳 진출",
+      "source": "livesnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkZVZDV1I3MGJ0RU1Oc0o3cnBOdmxfR1hLVkEyd3RlSGIxS19YbmtCVHlTbGtOVWhVZkVmdmZjbkxTWGZZZmJDNnFFOGhJa1U0M1Y3ZUJYZUtDQ29XNjBVbWVn?oc=5",
+      "published": "2026-12-09T05:25:03+09:00",
+      "snippet": "에이피알, 메디큐브 국내 약국 입점 확대…12월 중 전국 100여 곳 진출 livesnews.com",
+      "query": "에이피알 뷰티",
+      "duplicates": 4,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "대한민국 '수출 1조 달러 시대' 개막··· 독일·미국·중국 이어 세계 네 번째 달성 : 네이버 블로그",
+      "source": "Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPME44aURJOUFxVEpXaVRIZWFtdGhTZ0JxZWVINmo4bFdsNGZUMHp0emZlOUNudzRCeGxkRk93b2hVaXdOMHFfMUV0bS1tYmtSTlI1ZzBQXzM3cVZlSms5ajF3YmNfeU5nc2h6blhBVlZBWjd1RzBybzBGVHRxcmJjZUp1Qm1ySFFBbjNfV1h3?oc=5",
+      "published": "2026-12-09T00:40:15+09:00",
+      "snippet": "대한민국 '수출 1조 달러 시대' 개막··· 독일·미국·중국 이어 세계 네 번째 달성 : 네이버 블로그 Naver Blog",
+      "query": "화장품 수출",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "콜마그룹, 2027년 정기 임원인사 단행… R&D·기술 인재 등 총 22명 전진 배치",
+      "source": "www.cncnews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LV2ZLTXVDbmRDcE1xQURjNGdpNGVJZFcxRUdTNElXandWblpHNWVUMlR4RlJ3VkhwTDlQbmRDaWVRbnZyU1ItRVhEZTFWUWVMLTl5S19XX2pVV0xfaldjckNEZ3JQejliUWNFa3NCSQ?oc=5",
+      "published": "2026-12-08T18:48:11+09:00",
+      "snippet": "콜마그룹, 2027년 정기 임원인사 단행… R&D·기술 인재 등 총 22명 전진 배치 www.cncnews.co.kr",
+      "query": "화장품 수출",
+      "duplicates": 6,
+      "category": "기타",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "아마존 넘어 현지 매장으로…K-뷰티 영토 확장",
+      "source": "포쓰저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ic1UxazlwcWZhSEVBNG1KQzNYb1ZRdUlDQnNFUm9KV2cyR3VXR2hFYlFnb09UZWZxRkhPVmFPYTIySElQUWJIVkRaWU5FTHJpYTMtVzhzM3ZNR3NMUFhKaWpIaE8?oc=5",
+      "published": "2026-12-08T17:58:44+09:00",
+      "snippet": "아마존 넘어 현지 매장으로…K-뷰티 영토 확장 포쓰저널",
+      "query": "K뷰티",
+      "duplicates": 4,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": []
+    },
+    {
+      "title": "[유통 레이더] 아모레퍼시픽·무신사·우아한형제들, 성장 기반 강화…아마존 신기록·선물하기·송년행사",
+      "source": "더밸류뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JT0pzQ0tjMlZfVVl0RGNWNUpyODJGb2Z5eVFtSzNyV3U0bmRDR04yY1dKRzM4VTA3WDlBTUFHTkFPVm1UTzFDbHdIYW95UFBmcmsxOA?oc=5",
+      "published": "2026-12-08T17:57:13+09:00",
+      "snippet": "[유통 레이더] 아모레퍼시픽·무신사·우아한형제들, 성장 기반 강화…아마존 신기록·선물하기·송년행사 더밸류뉴스",
+      "query": "아모레퍼시픽",
+      "duplicates": 0,
+      "category": "유통·채널",
+      "relevance": 6,
+      "companies": [
+        "아모레퍼시픽"
+      ]
+    },
+    {
+      "title": "아모레퍼시픽·LG생활건강·애경산업, K뷰티 해외 전략 다변화",
+      "source": "폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85NlB2c19YU2JaLXNGRE80SVBhR1NGdmMxTFRqb3JtQTRlOVJlUUphY0d1T24teWtwUFZ4bWNqVWhlTXU5UFpVcXMybkhuZkFHRkl5V1pGQzVSdDUzVnhVZy04a2JlYWgzQzZGWU5n?oc=5",
+      "published": "2026-12-08T17:38:22+09:00",
+      "snippet": "아모레퍼시픽·LG생활건강·애경산업, K뷰티 해외 전략 다변화 폴리뉴스 Polinews",
+      "query": "화장품 산업",
+      "duplicates": 3,
+      "category": "브랜드",
+      "relevance": 6,
+      "companies": [
+        "아모레퍼시픽",
+        "LG생활건강",
+        "애경산업"
+      ]
+    },
+    {
+      "title": "연말에도 쉴 틈 없는 K-뷰티, 하반기 수출 43%↑... 서구 오프라인·디바이스 타고 고공행진",
+      "source": "코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2My1pZ3dLWlFXVzVRQ3JXakt1RkstaERIcFVIaG1qdHlmbzRYTTlSREE1U1lEanEzUGg2ZkUxeDNjNnpNVVVUNGFUZkN3b3lZcWhVczFNb2JMdmUyeEtBTVQzQQ?oc=5",
+      "published": "2026-12-09T16:12:24+09:00",
+      "snippet": "연말에도 쉴 틈 없는 K-뷰티, 하반기 수출 43%↑... 서구 오프라인·디바이스 타고 고공행진 코스인코리아닷컴",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "수출·해외",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "무신사 입점 방해 주장에 올리브영 “27년간 K뷰티와 동반성장…정상적 경쟁”",
+      "source": "이코노미사이언스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pTG1GeXlYdk45YjZjTG43Ul9OY3JEUXh6Nl84a3VzNlpCNldiZjNCRllyWEtyMVExYnEzNzkyREdCdHl6QkhNOVIxSVp5b2hqWHFxQ3cyWkItLUtWVkJ4Ui1pcS1iR0c5cTZVZFptQQ?oc=5",
+      "published": "2026-12-09T15:34:48+09:00",
+      "snippet": "무신사 입점 방해 주장에 올리브영 “27년간 K뷰티와 동반성장…정상적 경쟁” 이코노미사이언스",
+      "query": "K뷰티",
+      "duplicates": 0,
+      "category": "유통·채널",
+      "relevance": 5,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "‘화장품 브랜드 나한테만’…무신사 대 올리브영, 브랜드 입점 공방",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qa0xaYXdtN3JwQWJpWTVHOTc3b1dySDhPSktxNVpqZk9ERnc3WG1qYmlkdWkzdTdoeG1jSEhhbHBIQ00zdXVZcjJsbWhBOURvNzVoVFNleXp5SkVOdlRqa1VTTnJRcnFj?oc=5",
+      "published": "2026-12-09T15:32:00+09:00",
+      "snippet": "‘화장품 브랜드 나한테만’…무신사 대 올리브영, 브랜드 입점 공방 한겨레",
+      "query": "올리브영 화장품",
+      "duplicates": 0,
+      "category": "유통·채널",
+      "relevance": 5,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "엔코스, ‘3천만불 수출의 탑’ 수상… 글로벌 K뷰티 제조 경쟁력 입증",
+      "source": "뉴스와이어",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXSzNLVW12Q21sY1hpSTFjV3d2WktxYUdzZXNMT3NXWDh6YkFzSmpMYmd3TkliZ2MwMWQwNGlraGdkbXlUUE8wc2FsRTItT3FGS0FvcE5KaUN5NmRSWE5R?oc=5",
+      "published": "2026-12-09T14:40:15+09:00",
+      "snippet": "엔코스, ‘3천만불 수출의 탑’ 수상… 글로벌 K뷰티 제조 경쟁력 입증 뉴스와이어",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "수출·해외",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "조상호 시장, 한국콜마 방문…\"기반시설 부족 없도록 현장 챙길 것\"",
+      "source": "대전일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrMG5LNEQwLWlQamUzWVVCNFlLQkFxZzVsTTFIeGxjVDQwSnFOdmhJcjR2eGk2aVgybXJBSkJJTWMtZ0o2RjN1VU9yTmxPZC05Z1UtZ1ZIcF92NkhXek5BRWhfS2FvUG9odV9pbFd2MA?oc=5",
+      "published": "2026-12-09T14:30:00+09:00",
+      "snippet": "조상호 시장, 한국콜마 방문…\"기반시설 부족 없도록 현장 챙길 것\" 대전일보",
+      "query": "한국콜마",
+      "duplicates": 4,
+      "category": "ODM·OEM",
+      "relevance": 5,
+      "companies": [
+        "한국콜마"
+      ]
+    },
+    {
+      "title": "무신사, 브랜드 입점 방해 주장에 올리브영 \"정상적인 비즈니스 활동 왜곡 행위\"",
+      "source": "남다른디테일",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBqRlBJSl9rZXI2bm94WjBGMW9tMlYySDBtNWYzc2dfQmc5VWEwdGs2U3ZKQ010TWt6Y29kWlJaaGlxdw?oc=5",
+      "published": "2026-12-09T14:21:59+09:00",
+      "snippet": "무신사, 브랜드 입점 방해 주장에 올리브영 \"정상적인 비즈니스 활동 왜곡 행위\" 남다른디테일",
+      "query": "올리브영 화장품",
+      "duplicates": 0,
+      "category": "유통·채널",
+      "relevance": 5,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "무신사 ‘입점 방해’ 주장에 올리브영 “자의적 정황으로 갈등 조장”",
+      "source": "한국금융신문",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5Rm1LWTJ6SkNydVhGYm1zdW5RVmFXdGlmaVRKZ08wZkRHOEJGT3pjdDdicHpKU2luMjVwa2FRQWRzcmhUcWktRHctWjIydUoyNnVhVTZURVFqSFFsdWZYQjdvOE8wRmlBaDFYLS1iN3pVMUJWeWd6TFloTFA?oc=5",
+      "published": "2026-12-09T13:45:14+09:00",
+      "snippet": "무신사 ‘입점 방해’ 주장에 올리브영 “자의적 정황으로 갈등 조장” 한국금융신문",
+      "query": "올리브영 화장품",
+      "duplicates": 0,
+      "category": "유통·채널",
+      "relevance": 5,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "한국 화장품 '짝퉁'이 이렇게 많다니...해외서 7만건 차단·압수",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaNGZ4ZEJnQ1k0aFNFQk5UWHlPb1FJeWlGY0wwUk1MdnhWa29fOWtiN1V6NGNnZnpLTDZZeUYxWXJ4aTN2VHBhRzN3b2VIT3FWTTNsU2g2YUtiVGRCdW5KTC1UWXJudlcwNFHSAW9BVV95cUxPRUhqRkh0a1U5WkV6elhGMkdTdUlkQzJGaU8tSE5Hc1JuUEZ3QTdrc2F6ZzdtR2YyMzFtSDBTNFVhSVB6Y2x5RW1lY0FoRF9WT3A5NmFHM0ppRldPazRtS1JwdlM3ZF9Ua3gtdDd6Mk0?oc=5",
+      "published": "2026-12-09T13:08:19+09:00",
+      "snippet": "한국 화장품 '짝퉁'이 이렇게 많다니...해외서 7만건 차단·압수 머니투데이",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "수출·해외",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "\"브랜드 입점 방해\" 무신사, 올리브영에 개선 요구",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzd1g1NlJvX19UOEYwZUdWb19KdE94TEc1OWU5YXpvQk13NDJBa2xfcTJFTFlneXY3a25peDRoT3FCdnRobXNicVJrUFJUS2VUMGpQLVhiWGlXdw?oc=5",
+      "published": "2026-12-09T13:00:41+09:00",
+      "snippet": "\"브랜드 입점 방해\" 무신사, 올리브영에 개선 요구 파이낸셜뉴스",
+      "query": "올리브영 화장품",
+      "duplicates": 0,
+      "category": "유통·채널",
+      "relevance": 5,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "[현장] 무신사, 올리브영에 ‘전면전’ 선포…”뷰티 매장 입점 방해 행위 즉각 중단하라”",
+      "source": "알파경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yMVdWOU1NM2J0MS1SMlNTMVNUVWpwbjZhWEVtR3VXRDB6QTBRbFBnOUNXejZodlhKbmN6bWMzbkFiX09WemtIZnFqYXNtZ01Ra3Zqdmw3VkN0WHYwWG90THdpT3B5OEpsaUdCXzZB?oc=5",
+      "published": "2026-12-09T12:53:19+09:00",
+      "snippet": "[현장] 무신사, 올리브영에 ‘전면전’ 선포…”뷰티 매장 입점 방해 행위 즉각 중단하라” 알파경제",
+      "query": "올리브영 화장품",
+      "duplicates": 0,
+      "category": "유통·채널",
+      "relevance": 5,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "[이슈&논란] “올리브영이 뷰티 브랜드 입점 방해”…무신사가 보낸 내용증명 '성수홍대 혈투'",
+      "source": "뉴스스페이스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6dUwzVUw5YjNfR2VPaFdSYzJOeVltaW5jWEhiWFJTQkZKWmRtOTRBOG5UdDdNbm5ZMGNtZTg4amtudnhsTi1xQ2pVYXNVeVFJbExjcUxZX1U4NmxRS2ZIQg?oc=5",
+      "published": "2026-12-09T12:25:18+09:00",
+      "snippet": "[이슈&논란] “올리브영이 뷰티 브랜드 입점 방해”…무신사가 보낸 내용증명 '성수홍대 혈투' 뉴스스페이스",
+      "query": "K뷰티",
+      "duplicates": 0,
+      "category": "유통·채널",
+      "relevance": 5,
+      "companies": [
+        "올리브영"
+      ]
+    },
+    {
+      "title": "[2026 Review] 코스인 선정 10대 뉴스... K-화장품 '화양연화' 도래",
+      "source": "코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CelhNXzd6NEZ5a3NJRVJNa0tscXUzSjBwZXlRbEVnNmZhQTBfR0FJTjFKUjlHYm9rcXh1eFRBVkxJLTFzVEpoQ2JhRkktNE1DU0Mxd2owbzNMRHlhWXlYbEFwZ2dfQQ?oc=5",
+      "published": "2026-12-09T11:49:07+09:00",
+      "snippet": "[2026 Review] 코스인 선정 10대 뉴스... K-화장품 '화양연화' 도래 코스인코리아닷컴",
+      "query": "K뷰티",
+      "duplicates": 5,
+      "category": "기타",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "K뷰티 글로벌 흥행에 짝퉁 기승…'위조상품과의 전쟁'",
+      "source": "법치뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iZE9yMmdkazBWaTVRUXdna0FfMGROWEpuT0R1NjNuMDhxZFhlT1BkVWwxeTdqbV9TR3h3V0VyUUtaT2lVTDh0YVB5LUVFRzR3aWMzMkNabmwxSVE1TE45LUNSeW_SAWhBVV95cUxPM2lybGhzZUdwNzlUMUZWbEhaWlNDMzlGVkVvYXpiZ29Tdmd0OUFxVEVzRFZza2Njcll5OWdUTjI2eEhoU2xRY25lM0Q1ZUxQcEYxemNGM0tQRHlNMkNKSWRGc0ROUFZIQQ?oc=5",
+      "published": "2026-12-09T10:24:57+09:00",
+      "snippet": "K뷰티 글로벌 흥행에 짝퉁 기승…'위조상품과의 전쟁' 법치뉴스",
+      "query": "K뷰티",
+      "duplicates": 5,
+      "category": "기타",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "지식재산처, K-뷰티 인기에 올라탄 짝퉁 해외 위조상품 6만건 넘게 차단",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jVmtqS200UDRMN0ZpOW8yQUw3NGtjaldkc21sdUtwVUFTa2p2WjdKLTRVZEN0YkVkNlh2azdXNmFVTS1ScjZEQ29GTFhIQQ?oc=5",
+      "published": "2026-12-09T10:06:27+09:00",
+      "snippet": "지식재산처, K-뷰티 인기에 올라탄 짝퉁 해외 위조상품 6만건 넘게 차단 전자신문",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "수출·해외",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "블프 흥행 업은 에이피알, 미국·유럽 아마존 월매출 사상 최대 |",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wRHJ5V1lBUkhYMUs2X2R3YkpzUk1IWmtBaUFkelEwLUlpblJnTExJT0lVWU5ES29nY2JNOHZrNmE5aE5LQXVaUUNhREdvQk16UmtGZEdmczFaMm14SUJMVEVQVFBqTG55ZzZmQjZEV3I4VXBj?oc=5",
+      "published": "2026-12-09T08:45:21+09:00",
+      "snippet": "블프 흥행 업은 에이피알, 미국·유럽 아마존 월매출 사상 최대 | 연합인포맥스",
+      "query": "에이피알 뷰티",
+      "duplicates": 1,
+      "category": "수출·해외",
+      "relevance": 5,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "콜마 ‘K뷰티·제약 해외 사업 드라이브",
+      "source": "세계일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52VTRtaEcxOVdPcmlUWkVQSldiQlIwRHE1V2RkazlQdndOTl81OEFEakFLMGR3VVdEaEdMb3ktelEwRFprZlIwT1pfVGR6VlcxcWZLMTMzT1dOYS0wcU9yMGxXa2tBQXpzUTRF0gFUQVVfeXFMUDJxVjdxMEhjVEpYNVBVTlRoNDE5eGlWelljNWx6NFdNcS1BU0cxTU01djBXa3JzcFczaU85OWZBRFFyN1VjbWFEU2NJTlRQS0FXQlpP?oc=5",
+      "published": "2026-12-09T06:00:00+09:00",
+      "snippet": "콜마 ‘K뷰티·제약 해외 사업 드라이브 세계일보",
+      "query": "K뷰티",
+      "duplicates": 3,
+      "category": "수출·해외",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "[LG생활건강] 닥터노비드 20만개 판매 넘어…액상 콜라겐 신제품 출시",
+      "source": "웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00NkJTZktXdXJtck8xOWVNUkRENVItcklxQlVjQkpyZ0dTNHYyQXBRUVRkTGZGSnVsSDc0X1hXUVBNQUE5Zk5jMklkbk15eDRmSEN4MTZPSmNEVE9nRko1eWtlT0gwTmZtVUx0R0lzZWJSZw?oc=5",
+      "published": "2026-12-09T00:45:53+09:00",
+      "snippet": "[LG생활건강] 닥터노비드 20만개 판매 넘어…액상 콜라겐 신제품 출시 웹이코노미",
+      "query": "LG생활건강 뷰티",
+      "duplicates": 0,
+      "category": "브랜드",
+      "relevance": 5,
+      "companies": [
+        "LG생활건강"
+      ]
+    },
+    {
+      "title": "외국인 몰리는 약국…K-뷰티 새 유통채널로 부상",
+      "source": "포쓰저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DOTFROXJOS0tJajU1OTVxLUp4bU85dVAyeG81bFZxVkpTRHczSmtTck5Wb2hzT09nemM1RllJT0x2elc5TDRwMVVpd0I3b2xfWlRPMnNOcGpZTE40SW9FZmVCblM?oc=5",
+      "published": "2026-12-08T18:20:53+09:00",
+      "snippet": "외국인 몰리는 약국…K-뷰티 새 유통채널로 부상 포쓰저널",
+      "query": "K뷰티",
+      "duplicates": 1,
+      "category": "유통·채널",
+      "relevance": 5,
+      "companies": []
+    },
+    {
+      "title": "LG생활건강·한양대, '유산균 유래 엑소좀' 활용 노화세포 회복과정 세계 최초 규명",
+      "source": "비즈니스플러스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RNkh4SW11a29MYnlLZldZZUk2WFA3eWtiUHhRTlpHODBzaGl0NE5pSTQzSGhFSlU5MWVNNHc4V21DX285ZS0zMFYyZmtHTkNtNHVPOTQzSWx2UklMVmNXNEc1U0JWTXBZLVV3dTFicw?oc=5",
+      "published": "2026-12-08T16:50:12+09:00",
+      "snippet": "LG생활건강·한양대, '유산균 유래 엑소좀' 활용 노화세포 회복과정 세계 최초 규명 비즈니스플러스",
+      "query": "LG생활건강 뷰티",
+      "duplicates": 3,
+      "category": "원료·부자재",
+      "relevance": 5,
+      "companies": [
+        "LG생활건강"
+      ]
+    },
+    {
+      "title": "에이피알 | 닥터멜락신 인수로 멀티브랜드 전환, 수익성 개선이 관건",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1l1QnlDN21CcTRCWmRfRVVtOFpFSGZ1Znl4d0NPQi1oNzhGSVp0OXlDOG4tWDFZT2IwZFVhbUtoQjFONUJ2U3VaN2tnQnFZS1luWUNwakdkYUloakIzY2UwNnVCc1Q5X3RBT2pjdTJOcEQxRjdxSUpmYVBJcVUzTGhQUHZLbGNJ?oc=5",
+      "published": "2026-12-08T16:43:00+09:00",
+      "snippet": "에이피알 | 닥터멜락신 인수로 멀티브랜드 전환, 수익성 개선이 관건 네이버 프리미엄콘텐츠",
+      "query": "화장품 수출",
+      "duplicates": 2,
+      "category": "브랜드",
+      "relevance": 5,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "애경산업, 자립준비청년 위해 5.4억 상당 물품 후원",
+      "source": "보건신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QenZGTkNCR09SVGhWOXZnRE1ISWtRREIwZDBaWGN2eml5QkpfUlpKVE9xYmRUQ19fRm9vb213YjVEdnY3dVdTa0NxdFEzazVYR3diaW85bExQOVR2QzVaSnpZSQ?oc=5",
+      "published": "2026-12-09T15:49:53+09:00",
+      "snippet": "애경산업, 자립준비청년 위해 5.4억 상당 물품 후원 보건신문",
+      "query": "화장품 산업",
+      "duplicates": 3,
+      "category": "브랜드",
+      "relevance": 4,
+      "companies": [
+        "애경산업"
+      ]
+    },
+    {
+      "title": "제주 수출의 새로운 도약, 함께 여는 무역의 내일",
+      "source": "컬처제주",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hM0EzNXpPMzhMd1Foa09IRHBFNmtJZFR5MUpDZ0k5NmFMVHo3OTRmR2d6LVAyb085amNMaEJscHZLSnJGanVpZkhhaVRnUTUxQUhkbGR6YUJOejBhVVNnV2d5V2Y1cUxyWEFF?oc=5",
+      "published": "2026-12-09T15:17:00+09:00",
+      "snippet": "제주 수출의 새로운 도약, 함께 여는 무역의 내일 컬처제주",
+      "query": "화장품 수출",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "콜마비앤에이치, 국산 약용작물 기능성 연구 공로로 농식품부 장관표창",
+      "source": "우먼타임스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYMFBnTU50NnRaNlE0WEhDcGRfMFlFTDRJSms4c3VPb0cwbWE4WW9pNDRSMVItWGFGYkRKYVFMLThwUGYwWWpRajMzTC1yWTBsNWUwbXAxNU94WkdCeng1RHREYktXZ1g1ejRwS3VJeF_SAXRBVV95cUxQRnFva0lsVk1ReF9WU3Nkb3RsVllxeTdnbGtVWGxRZWt6ano5MGJPbl9FUW5qRHJMQksxcTVVal9ZajZTZGQwTVE2N0Y2M1RmQm9HUklWYURfRndfaDRmR3dVZmNkbUkzXzFJZjczdl9aS2N6QQ?oc=5",
+      "published": "2026-12-09T09:59:41+09:00",
+      "snippet": "콜마비앤에이치, 국산 약용작물 기능성 연구 공로로 농식품부 장관표창 우먼타임스",
+      "query": "한국콜마",
+      "duplicates": 4,
+      "category": "기타",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "뷰티업계, 해외 공략부터 신제품 출시·사회공헌까지…연말 마케팅 활발",
+      "source": "세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NU1pQMEtxMTlRNlo5cmo4OUVDVHE5TEJZYloyTWE2QnVpaVVaX180bjlDSWdQM1Y2QXFfWkZ5MXVLLWIyb0Y3aFFNWDBHTVZ1c3pOU3lLYVXSAVRBVV95cUxOSVVUWHBWQkFwcGdZR29nQzJMQjhOZTZZNk9fejExbW9TOUFFYzBSX2ZTemFJNDd5TkY3WlN1V01TZnVOTnluTWdVZjRlWnU1WDc3NXo?oc=5",
+      "published": "2026-12-09T09:57:46+09:00",
+      "snippet": "뷰티업계, 해외 공략부터 신제품 출시·사회공헌까지…연말 마케팅 활발 세계일보",
+      "query": "화장품 산업",
+      "duplicates": 0,
+      "category": "브랜드",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "에이피알, 블프 효과로 미국·유럽 월매출 경신",
+      "source": "재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PVmdZYmIxQi1SS0hzcnlvMzJ0dWtxN1phVklzM2Z6c2YwMUdQd3daTFRTcFhiSWhiaThoLU5wb19sdmk1WGRscmh2Zw?oc=5",
+      "published": "2026-12-09T09:57:00+09:00",
+      "snippet": "에이피알, 블프 효과로 미국·유럽 월매출 경신 재경일보",
+      "query": "에이피알 뷰티",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": [
+        "에이피알"
+      ]
+    },
+    {
+      "title": "K뷰티, 큐텐재팬 '뷰티 어워즈' 또 석권…톱10 중 9개 휩쓸어",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Cb3BFZTlOZ25BTFg4ME9ZX2ZqcWZTRGN5WThGeWpzaklKSnMxRFpwcTlmVFdFemd0WlJ5SUVLcHR3UERVS0xYdkhPSkEydw?oc=5",
+      "published": "2026-12-09T09:38:42+09:00",
+      "snippet": "K뷰티, 큐텐재팬 '뷰티 어워즈' 또 석권…톱10 중 9개 휩쓸어 전자신문",
+      "query": "K뷰티",
+      "duplicates": 4,
+      "category": "기타",
+      "relevance": 4,
+      "companies": []
+    },
+    {
+      "title": "LG생활건강 ‘숨37°’, 美 코스트코 뚫었다…북미 유통망 확대",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10VTNOQ2xCVjNJVFNSWU5xRjlxNm45YjdBcmZLV2FOMEdJOWZLN2Y2aTNvYm5XT3pRRnFqY2sxd3M0bGQwbXEtNk9XOGR6Sk1qeEl4NUsxVnpTQ2xnbXVkd0FmUQ?oc=5",
+      "published": "2026-12-09T08:43:20+09:00",
+      "snippet": "LG생활건강 ‘숨37°’, 美 코스트코 뚫었다…북미 유통망 확대 더구루",
+      "query": "LG생활건강 뷰티",
+      "duplicates": 0,
+      "category": "유통·채널",
+      "relevance": 4,
+      "companies": [
+        "LG생활건강"
+      ]
+    },
+    {
+      "title": "미국 매출 2배·유럽도 역대 최대…에이피알, 성장 시장 넓어진다",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4R3JSdEVPeUZ0X05FY2FIMnJBT3lXTWNTeVRBZGtCa3hCSlNDRl9KSXB5OFRSTnExWFhDOV9qWUh1T2ZkZmtxcTRfd3FoTGJTQjVvYVZuNGEtbGlOQ3FLanhEdDZEUzNYS3dDUXhMblI5Wll5WHR30gF3QVVfeXFMUHhHclJ0RU95RnRfTkVjYUgyckFPeVdNY1N5VEFka0JreEJKU0NGX0pJcHk4VFJOcTFYWEM5X2pZSHVPZmRma3FxNF93cWhMYlNCNW9hVm40YS1saU5DcUtqeER0NkRTM1hLd0NReExuUjlaWXlYdHc?oc=5",
+      "published": "2026-12-09T08:19:12+09:00",
+      "snippet": "미국 매출 2배·유럽도 역대 최대…에이피알, 성장 시장 넓어진다 핀포인트뉴스",
+      "query": "에이피알 뷰티",
+      "duplicates": 0,
+      "category": "수출·해외",
+      "relevance": 4,
+      "companies": [
+        "에이피알"
+      ]
+    }
+  ]
+}
