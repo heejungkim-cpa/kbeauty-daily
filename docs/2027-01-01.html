@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K-BEAUTY DAILY — 2027-01-01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Song+Myung&family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #F2F0F5;
+  --card: #FBFAFC;
+  --ink: #17141F;
+  --ink-soft: #56505F;
+  --ink-faint: #8B8494;
+  --rule: #DDD8E3;
+  --strip-h: 60px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "IBM Plex Sans KR", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: 940px; margin: 0 auto; padding: 0 24px 96px; }
+
+/* ---- 머리말 ---- */
+
+.masthead { padding: 56px 0 28px; }
+
+.eyebrow {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0 0 14px;
+}
+
+.masthead h1 {
+  font-family: "Song Myung", serif;
+  font-size: clamp(38px, 7vw, 62px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+  margin: 0 0 10px;
+}
+
+.masthead p { margin: 0; color: var(--ink-soft); font-size: 14px; }
+
+/* ---- 색상 띠: 오늘 기사 분포 ---- */
+
+.strip {
+  display: flex;
+  height: var(--strip-h);
+  border-radius: 3px;
+  overflow: hidden;
+  margin: 8px 0 10px;
+}
+
+.strip button {
+  border: 0;
+  padding: 0 12px;
+  flex-basis: 0;
+  min-width: 0;
+  cursor: pointer;
+  color: #fff;
+  text-align: left;
+  font: inherit;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: flex-grow 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.strip button:hover, .strip button:focus-visible { opacity: 0.82; }
+.strip button:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
+
+.strip .seg-code {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  opacity: 0.72;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.strip .seg-name {
+  font-size: 12.5px;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 구간이 좁아지면 이름부터, 더 좁아지면 번호까지 숨깁니다.
+   잘린 글자를 보여주느니 색과 폭만 남기는 편이 낫습니다.
+   가려진 내용은 마우스를 올리면 말풍선으로 나옵니다. */
+.strip button.tight { padding: 0 7px; }
+.strip button.tight .seg-name { display: none; }
+.strip button.micro { padding: 0 3px; }
+.strip button.micro .seg-code { display: none; }
+
+.strip-legend {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  color: var(--ink-faint);
+  letter-spacing: 0.04em;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--rule);
+  padding-top: 8px;
+}
+
+/* ---- 오늘의 흐름 ---- */
+
+.briefing {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 28px 30px;
+  margin: 34px 0 12px;
+}
+
+.briefing h2 {
+  font-family: "Song Myung", serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.45;
+  margin: 10px 0 20px;
+}
+
+.briefing ul { margin: 0; padding: 0; list-style: none; }
+
+.briefing li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 9px;
+  color: var(--ink-soft);
+  font-size: 14.5px;
+}
+
+.briefing li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 10px;
+  width: 9px;
+  height: 1px;
+  background: var(--ink-faint);
+}
+
+.briefing .watch {
+  margin: 20px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+
+/* ---- 필터 ---- */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 36px 0 30px;
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+  padding: 14px 0;
+  z-index: 5;
+}
+
+.filters button {
+  font: inherit;
+  font-size: 12.5px;
+  padding: 5px 13px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.filters button[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.filters button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+/* ---- 기사 ---- */
+
+.group { margin-bottom: 46px; }
+
+.group-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 9px;
+  margin-bottom: 4px;
+}
+
+.group-chip { width: 11px; height: 11px; border-radius: 2px; flex: none; }
+
+.group-head h3 { font-size: 15px; font-weight: 600; margin: 0; letter-spacing: -0.01em; }
+
+.group-head .note { font-size: 12.5px; color: var(--ink-faint); margin-right: auto; }
+
+.group-head .count { font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--ink-faint); }
+
+.item { padding: 15px 0 15px 16px; border-bottom: 1px solid var(--rule); border-left: 2px solid transparent; }
+
+.item:hover { border-left-color: currentColor; background: rgba(255,255,255,0.5); }
+
+.item a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: -0.012em;
+}
+
+.item a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 7px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11.5px;
+  color: var(--ink-faint);
+}
+
+.meta .dot { opacity: 0.5; }
+
+.tag {
+  font-family: "IBM Plex Sans KR", sans-serif;
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 3px;
+  background: rgba(23, 20, 31, 0.06);
+  color: var(--ink-soft);
+}
+
+.dupes { font-style: normal; opacity: 0.75; }
+
+/* ---- 꼬리말 ---- */
+
+.foot {
+  margin-top: 60px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11.5px;
+  color: var(--ink-faint);
+  line-height: 2;
+}
+
+.foot a { color: var(--ink-soft); }
+
+.archive { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+
+.empty { padding: 60px 0; text-align: center; color: var(--ink-faint); }
+
+@media (max-width: 640px) {
+  .wrap { padding: 0 16px 72px; }
+  .masthead { padding: 36px 0 20px; }
+  :root { --strip-h: 48px; }
+  .strip .seg-name { display: none; }
+  .briefing { padding: 22px 20px; }
+  .group-head .note { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">2027.01.01 금</p>
+    <h1>K-BEAUTY DAILY</h1>
+    <p>K-뷰티 산업 뉴스 브리핑</p>
+  </header>
+  <div class="strip"><button data-jump="브랜드" style="flex-grow:23;background:#A8456B" title="브랜드 23건 (29%)" aria-label="브랜드 23건, 눌러서 이 분류만 보기"><span class="seg-code">01</span><span class="seg-name">브랜드 23</span></button><button data-jump="수출·해외" style="flex-grow:17;background:#4E4380" title="수출·해외 17건 (21%)" aria-label="수출·해외 17건, 눌러서 이 분류만 보기"><span class="seg-code">05</span><span class="seg-name">수출·해외 17</span></button><button data-jump="기타" style="flex-grow:17;background:#8C8A93" title="기타 17건 (21%)" aria-label="기타 17건, 눌러서 이 분류만 보기"><span class="seg-code">00</span><span class="seg-name">기타 17</span></button><button data-jump="유통·채널" style="flex-grow:8;background:#8A6634" title="유통·채널 8건 (10%)" aria-label="유통·채널 8건, 눌러서 이 분류만 보기"><span class="seg-code">04</span><span class="seg-name">유통·채널 8</span></button><button data-jump="ODM·OEM" style="flex-grow:4;background:#3F5C82" title="ODM·OEM 4건 (5%)" aria-label="ODM·OEM 4건, 눌러서 이 분류만 보기"><span class="seg-code">02</span><span class="seg-name">ODM·OEM 4</span></button><button data-jump="규제·정책" style="flex-grow:4;background:#2F6560" title="규제·정책 4건 (5%)" aria-label="규제·정책 4건, 눌러서 이 분류만 보기"><span class="seg-code">06</span><span class="seg-name">규제·정책 4</span></button><button data-jump="실적·공시" style="flex-grow:3;background:#7A4A55" title="실적·공시 3건 (4%)" aria-label="실적·공시 3건, 눌러서 이 분류만 보기"><span class="seg-code">07</span><span class="seg-name">실적·공시 3</span></button><button data-jump="주가·시황" style="flex-grow:2;background:#6A6472" title="주가·시황 2건 (2%)" aria-label="주가·시황 2건, 눌러서 이 분류만 보기"><span class="seg-code">08</span><span class="seg-name">주가·시황 2</span></button><button data-jump="원료·부자재" style="flex-grow:2;background:#5F7343" title="원료·부자재 2건 (2%)" aria-label="원료·부자재 2건, 눌러서 이 분류만 보기"><span class="seg-code">03</span><span class="seg-name">원료·부자재 2</span></button></div><div class="strip-legend"><span>오늘 80건 · 9개 분류</span><span>최다 브랜드 23건</span></div><nav class="filters" aria-label="분류 필터"><button data-filter="all" aria-pressed="true">전체</button><button data-filter="브랜드" aria-pressed="false">브랜드 23</button><button data-filter="수출·해외" aria-pressed="false">수출·해외 17</button><button data-filter="기타" aria-pressed="false">기타 17</button><button data-filter="유통·채널" aria-pressed="false">유통·채널 8</button><button data-filter="ODM·OEM" aria-pressed="false">ODM·OEM 4</button><button data-filter="규제·정책" aria-pressed="false">규제·정책 4</button><button data-filter="실적·공시" aria-pressed="false">실적·공시 3</button><button data-filter="주가·시황" aria-pressed="false">주가·시황 2</button><button data-filter="원료·부자재" aria-pressed="false">원료·부자재 2</button></nav><div id="feed"><section class="group" data-category="브랜드"><div class="group-head"><span class="group-chip" style="background:#A8456B"></span><h3>브랜드</h3><span class="note">브랜드사 실적·신제품·마케팅</span><span class="count">23</span></div><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTDQ2NGpuYWROWjU4T0lLSXVWYWstMzJ4UFZvRXVxQ0t2OTVUb09fckJ2U25NOGxwOFR5LUJ0V1hCZGd1TmZPNk0tMzdhRkhBVlRLb0hhTEU5NUd4bU9FWm5Jc19jZzhjN2IxaXZKNWp0S0Zw?oc=5" target="_blank" rel="noopener">아모레퍼시픽 라네즈, 크림 스킨 2027년 새해 캠페인</a><div class="meta"><span>글로벌뉴스통신GNA</span><span class="dot">·</span><span>16:18</span><span class="dot">·</span><span class="dupes">6개 매체 보도</span><span class="tag">아모레퍼시픽</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGc4aGp2ZUFYTG9leTZPTEZlRTZIZF9HOERvZlh5am00RGFNMy02X3p2R1ZnMzZ3THRXaTZCVzdjSzBCYzdZbWVBUnZ3MzRUVDlzaGtUN2RFZW5DUi1XUkJhMnNaZDVuVHJ4TkpkdE1scU92TkFpaEJON2tmZ3ZSS1l6Q0pGSmdrc3BBa2FXdFpfOUHSAacBQVVfeXFMT3ZaMFhVcjRfWXdUSXVNYW1XRDhXa1FMVnhBMGVrMlRKNTFfOXJiNkliV2tMN3VTWTRRYy0wN1hPNXNnOXVFSWpiSUV1NERDNmx0dnZDUm1NOEpBcXlmMmxSa3cybmk0SVpHRFhZY1FkV3NETnBwODdqR1J2T0RadXg3R3BiMm8yQ1VJRWs4elpWYkMtNlppRV9zSGhSR3hFdGRJQjBwQlk?oc=5" target="_blank" rel="noopener">수출은 K뷰티 브랜드가 이끌었는데… 주가는 ‘화장품 공장’이 날았다</a><div class="meta"><span>Chosunbiz</span><span class="dot">·</span><span>13:57</span><span class="dot">·</span><span class="dupes">7개 매체 보도</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iVU5YUXFPTHVfWXNPOUdvRm5MTm1HSUwxUnJXNnc0b2pxMkwxc3Bnb3FGWUwwZEtLMzhPYklEZlFoSWpURGctT0kwOWZPUTI3M0NvMkF5NVhDQlNrZEhUaHhTWkE?oc=5" target="_blank" rel="noopener">누적 12만 명 시청… LG생활건강 엘라스틴 ‘수티컬즈’, 올리브영 샴푸 1위</a><div class="meta"><span>열린뉴스통신</span><span class="dot">·</span><span>17:47</span><span class="dot">·</span><span class="dupes">7개 매체 보도</span><span class="tag">LG생활건강</span><span class="tag">올리브영</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5rNnlnYXRtRF9DdG1KOGVuOGJNcHBxakEyekxjMlBIVUN0c0hsS0wtZEdTVXlhZ1FVVTdraS1MQldvQW1rTjR5MzVrSmtpM181cng2RFk3UDlWTDJMN1NIMGNuTndJMk41dkcwdA?oc=5" target="_blank" rel="noopener">LG생활건강 엘라스틴 수티컬즈, 첫 올리브영 라이브 성료…프리미엄 헤어케어 신흥 강자 부상</a><div class="meta"><span>나눔경제뉴스</span><span class="dot">·</span><span>08:44</span><span class="dot">·</span><span class="dupes">5개 매체 보도</span><span class="tag">LG생활건강</span><span class="tag">올리브영</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMihwlBVV95cUxORko3dXJPV25HcFdmVmRXczZydUdhOXNVaHRwMU1MYkZ4eWVQb0w3UXJFN0hld1lQRUMwXzd5LUNRbXBkOUh6YTlhdHN5ZlpzUzFzLWlQTkRhUWxlVk96WDNmODZRMUI0ejY2Nzczem91RjdOVXVWUnZtYVpVcER0bVVUakVNWWQ1cFJGc2ZFWUswdzl2dTlaRXQ0b3hCLWw3NzJqUV9nWW02SXp5TjZsUVZ0RV9KWUV6c2tXRFlJOHVaZjNnaFFrSDZDTmFzaWJrZVBzeUx5bGlZNjQ1ak04RVNubmh1NjdOUmVZN3ltUE52MUxGTlMzUHk2X3ZBZFNPR0hGTjBQeUxyX2xUcGlmSXF2WXQ5NGlxUkVqZy1RazZscWlMNjdiZ2dCcFhWRXNwcWt2V2hnVFh2NkdmT1dNdGhaNGpFWUlKaHNtZm5jcnNHSVZmYXd5cFAzSUlpTGxyNzQ2R2FWWDZZRFhaR282M1FVVTM1MU9aUEJqSmFIbXlzM2JJVTdGSDBiRmdkeHNRVTJST3pWZ1V4aVo4MFUweHJHMUdtdElVVW1MZmlRcFRfZFU2emhuOVd0a2EzUFZLTndyX09udGl3Z1FuWEFWcEYyR0lzUEl1bThNNzBJSzhPSlE0VHBOSXRwRGQwaWNJb255UVBBVU9IMEJnaGJnV1ViSm5EbmVOSnBWZmJURUp2Z2FXWDBWWExNRzdra2FkQWdrckJKOXU2TmEtckVaX1I4VGsybHFBYjJvTjhFaUxHaDNtaGxpdVVRQ0dQVU1uZTNKMUt2LTBMdjUxcGVsQ3Bab1ZJVUZNX25qN2Y1WHZlVlJ1TzJjdGwyQWpsaW50ZzFXWFJGbHJlRVlqTXNxR2E1ckNaakpYeDU1bVhBMWkzLXhsVUVEYXRCSWFsSGk0ZzEzNlhZcDhnblhSdXpHU01WcHdsU1pSUHlRYmR0REtKZXdNMmNxTDhHczdtbTFPTlpXeUcya3g0NXgwakwyVlh2aVhMeGNsUjZBZFRTcXZjT19zZmhKQnFsaXRMblllSURMRVF2aTFpNXYzZWVKaEpOeVJJM0dNeS1hcEdMMGNyOXZkRXc1UmprREhwSFlvNGxRVjBSd0wwZ3k4N0lUVnp5V3NyX21feEdZdVMyRDRlMXhzYnZYQ3Ezamtta1dzX2o2dGFZbk5hRmNSU3UzeFFHa2lPYjl1UnBlTlBuYV9ReTMyeWVETTM0RWtGdkhGTEdHNWFpTmU5NTNsTFRCcVBkZ08wNjQzR2lOaHY5Y3dmRC1CYm55QndOODJZc0oxT0lVdmtXY250dHAzWU1GTjBiYk9qQzFTQ0xSQk5HQ09hRFBBb2NnMk0wcnR1T3Z2TzFEWHM4TXNEelNzTXhreWN2U01hLXpoMUVyY21KWUpyOExDcHZ5X3FhaV9ndWw0U0tLb3VuMUtFUVZfV3RnOWNHR0RMZHI0RHR6R09ud3FIc3ZMNXNJems3VW5TQVhSRWNyeUZUR3JhTVIyWGo4V2JrYUJXajRJNG1ZS21TZU1GZWF4ZjBr?oc=5" target="_blank" rel="noopener">구다이글로벌 조선미녀가 지난 9월 영국 런던에서 열린 &#x27;K뷰티 슈퍼 브랜드 위크&#x27;에 참여해 오프라인 행사를 실시했다.</a><div class="meta"><span>전자신문</span><span class="dot">·</span><span>02:12</span><span class="tag">조선미녀</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5fOVR4NzNQNklka2NvdEUwblpIbjg1dHFPLWVoVl9VZFplRmVwaHBrVEctdEUxNko1WGFuaExuTEg1SkcwaC1yU21Ja3l1RUFnakhpMXJ4VmhQMDY1YTduYUNXTmJUNWx0WXYwT204YW8?oc=5" target="_blank" rel="noopener">광채 입술부터 탄력 모발까지, 새해 뷰티 신제품의 진화 [최기자의 화장품 털기]</a><div class="meta"><span>시장경제신문</span><span class="dot">·</span><span>23:54</span><span class="dot">·</span><span class="dupes">4개 매체 보도</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5kRERIMTJGZU5xejZTdGFkekVTczdoel82M2lGdXhDTUhQczRXUEJiNEtCRk9ZLTV5OVR5SlZXM3NvSkJXOGV4U0I1dkd3cjQ4eWRURGYzUHpKOFlGNHAwSnJPRV9rYVgyLUHSAW5BVV95cUxNa1g0Vnc0ajFDU2hsNHRwc2VpVFgzYUFwZnBveU1aaXFTa2Q1R2FqNWhjcjlRRzJVU1NtWGdrd1dJdDdFVnl1djdoenBNTy0xYVdQOUdqWmhrTmlYb0JFcmxKb0VXSlQ5Mjlna0l5Zw?oc=5" target="_blank" rel="noopener">LG생활건강 ‘엘라스틴 수티컬즈’, 첫 올영 라이브 1시간 만에 샴푸 1위</a><div class="meta"><span>뉴스드림</span><span class="dot">·</span><span>13:25</span><span class="dot">·</span><span class="dupes">5개 매체 보도</span><span class="tag">LG생활건강</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1sSlEtME9wdlhEM3drZ3dkc3lXaG4yR0xEWFlCMjUzcm9aTmtKYm1iNkEzN0ZwUWVCWTc4YzM5UUt4QkNuOGlQei1GdDF4ODFlTXR3b3BFWnZIc2FxZlp5aGk2VUhvMWQzM0E?oc=5" target="_blank" rel="noopener">[뷰티브리핑] 라네즈, 신년 운세 문화 결합한 캠페인 진행 외</a><div class="meta"><span>서울파이낸스</span><span class="dot">·</span><span>17:00</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9jSW9IemM1WWdzbWQ4LUdobVdQNjhzRTBBMjJWUmNjSlZyUjMwTERXbkFpY2xPNXhPUGdhcGNqekdpbXFXeFBVbjRvcWtlWm1ZMEFSQ0tSOWtWSV8tS2h1MFk1YzRyTnE5ajMtcw?oc=5" target="_blank" rel="noopener">[한국경제 한 수는?] 주류 발돋움한 K브랜드, 글로벌 성장판 키운다</a><div class="meta"><span>ER 이코노믹리뷰</span><span class="dot">·</span><span>12:00</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBSNmlONXpnV2NjWWt5XzhsUWgzNU5JdDBvZUREdFJ2REtDZ0RlajJNWnVTU3Y3NlFhR2JMd2NHWTBWR0ZJdVVETk41Mk1uS2FGRkJQUXYxZ2RrMjB1Q1FOeFFhZmVVWkVHaGk2LXpGb9IBc0FVX3lxTE1DMl9XMVJwWFdTLVE4aTBVbDYwYmRLaFdnZmYwTGVmRVRtdlR4YV9GZ2dpbWZBOURhbzg2Yl9XZFJCXzZWQkNMZ1JDWWdqTkNKeF9DM2JLZm00SF9YS2xDVW5mbnduSHVrRzVzRFFMSWJ5Wmc?oc=5" target="_blank" rel="noopener">LG생활건강, 엘라스틴 수티컬즈 올영 1위… 프리미엄 두피케어 투트랙 가동</a><div class="meta"><span>가치소비뉴스 컨슈머와이드</span><span class="dot">·</span><span>16:08</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span><span class="tag">LG생활건강</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XX1A2LVE3RXFNQ2ppUzZoZHdVQjRvM2F5VWpXVDNGaEE4ZlgyYVBSdjRHWDFNcjhDTmZQOVlsVi0zWkZCcFJSdlhSWjRuajB1dGQyUWlmbkttQ1gyU3pTRtIBeEFVX3lxTE5zTGt3OWNfaUNFMWM0XzRYZlFJbTVPNk00eU1TMWUySk1yTlFUVjJuYnRHM0RpbjNGNkhUU2VjSVVPUnJqaTJYSDJsUno5YXBtamMtYk5BcEtqdF9zRWpxdVhyREtMWmduQzh4NjdBMndvYmE3YUh4bg?oc=5" target="_blank" rel="noopener">[르포] 한류 호기심 넘어 &#x27;일상소비&#x27;로…도쿄 핵심상권 꿰찬 K브랜드 [한일 경제협력, 새로운 미래로③]</a><div class="meta"><span>뉴시스</span><span class="dot">·</span><span>12:00</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCUzliR0RYV0VEdXVwaU03NkFFV3pnLUdiQTBGbTN5QmE2ZTBhRUZRRm9jYnB4cWxNR1F3UmFIaFhGSl9ZTHBLTjF6LVpfVEt3bVhwQjlhQ0V1cW5qaUV1b01n?oc=5" target="_blank" rel="noopener">한국콜마·에이피알, CES서 ‘맞춤형 뷰티’ 기술 공개...로레알도 AI 진단 선보인다</a><div class="meta"><span>CWN</span><span class="dot">·</span><span>08:51</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span><span class="tag">에이피알</span><span class="tag">한국콜마</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lc3E0MGFydWxDdXZYelhwR0dINDhudDI2blF2YkpBVnRSalkzT29sRmxtVk5kWE9ESUs0NHdjN0tiRkk0Qk9IdlVpTFFlS2lqX2FyYzVkamR3eXpMWmc?oc=5" target="_blank" rel="noopener">인도 나이카, 발리우드 디피카의 스킨케어 브랜드 &#x27;82°E&#x27; 품는다</a><div class="meta"><span>더구루</span><span class="dot">·</span><span>06:30</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9DZVdhallZajZ3VktQY0w3N3ptdFBjRHFPWmxTYUpNTDVqaVRkb0p3aXZ1OHprOUpOOVJTSFVMMFZIMlUxbTNLN0IxaHZ3bVpHZHpqV0dWcmRJMzlWZDlXWFRfOWt5cDBjOGRv?oc=5" target="_blank" rel="noopener">K뷰티의 경쟁력은 ‘브랜드 신뢰’에서 시작된다</a><div class="meta"><span>주간신문씨엠엔</span><span class="dot">·</span><span>00:51</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1VWXQwbWpIOElvUHkzVkhhX2lOdzJ5U1l1YUZKYUtIdW9MX0xvcjBDbGx1VS1XR2pwOVUyOFh6MmtkY01pd1hsLTBTTjdsUHc3Y1R6dTZrc1VLTzRvNUh3Sk0xcVRkellyVmZCZnRKVQ?oc=5" target="_blank" rel="noopener">하루셀 화장품 브랜드가 베트남에 진출합니다.</a><div class="meta"><span>Vietnam.vn</span><span class="dot">·</span><span>22:26</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMiREFVX3lxTFBRcERnR2J3T3VDNkZNQ01fdFBoM2FlUlBydlJCN3lEUjBXWHRKOG9jNEFHR3N0TVd6OVN0RXNsZTN1LXND?oc=5" target="_blank" rel="noopener">한국·에콰도르 경제협력협정 발효…중남미 수출시장 새 길 열린다</a><div class="meta"><span>한국공공정책신문</span><span class="dot">·</span><span>19:01</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1RT2hSTHE3OHBXbFRRWGl5TFRWOEt6RG9mZFd5ZGtlQXhhemY0aG8zajlNVVNmMDhXdmFrejRiR08wc2VsRUtBNU43VGZQbC1iQ3dUVTVVQ0RPeVRpZlR5Z3ZRVXhwUDZyZi1sS3F5MA?oc=5" target="_blank" rel="noopener">[위클리오늘] 산업일반 소식_한미사이언스, LG생활건강(12.31)</a><div class="meta"><span>위클리오늘</span><span class="dot">·</span><span>18:02</span><span class="tag">LG생활건강</span><span class="tag">클리오</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBHUDF4NURuRTRKTFVERm1ES2hadURYM0RNSlFRb1JLVTRuZW9TblQ0SjJKNi0tSXV5cXRvLTB0WnhuY2wyNGtTeGdEaHpld2ZaUGpfelUyV3U3endGaUpMcU9qZFMyQmdyNFEtTdIBcEFVX3lxTFBMcUdfaHVpbWVkVURNdVNUckt4VWlMSUJ4aFVHMVNRUHN2ZnRjZWZ6NFViVmhYenVHYjFEWWJUQmFKUmN5QkR6WWh6c1QzQ2h1WWtkdWlBaDgzVGdLYWpmb2Q1UHVXdmx0RmpaTjVBRE8?oc=5" target="_blank" rel="noopener">뷰티업계, 새해 기념 에디션·신제품 선봬</a><div class="meta"><span>중앙뉴스</span><span class="dot">·</span><span>17:00</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KZE1vSkRtMEYwVmEyZmtadXNhSVlvanZ3VkdzcEIwYnBlaGg5NVJ1OUFIV3A3dGdNRHh4bU40UVB2T25MMDV3R2JuTmlubHA4RzBSRUw2MU1VZjdoTHhRS2R0NVYxQdIBakFVX3lxTFA0Sl9uQUhzdENSUEU3cEw0dGRtUXh2Y3pPNjlZbGkyOFV2TkdnNnplekRFV3k2SjNHZGhoSDd5QUdSalBZWjE2WkczY0ZVZ3hzemtYbDR6SVkyVXF3blg1b1NrVlgwdFZGX0E?oc=5" target="_blank" rel="noopener">[심층분석] K-뷰티 수출 150억 달러에 도전...2027년 승부처는 브랜드 경쟁력</a><div class="meta"><span>글로벌 비즈 뉴스</span><span class="dot">·</span><span>16:35</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMXl3Z0t4S01QdDN2VUlNZnNsTlM5SDdaNlZSRFQxSjJRU0VraVZkY2ZMUk5UdVdaNVVlal9iNWotVUd6bl9tbUhpQnc3Q3V2ZUFQcFJFbFEySVpsYlE?oc=5" target="_blank" rel="noopener">[제약사 성장점검⑨] DK센텔리안, 화장품 성장에 매출 1조 눈앞...미용 신제품 육성</a><div class="meta"><span>뉴스투데이</span><span class="dot">·</span><span>16:26</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjhBbmxnOEpmRmRqT3RmRVBwQlhoalY0YTNLOHc1NnhjV0RLWmRwYWptNDJDWjluSGpEMEduam1GRENvR3VIbmtTd0JJU20wMU9JdTJ5UnUwQTgwelZRaUFtX05JLVNWelQ2UTd2N1piX2FRSDVIcGozZVAwTjJJMzJKbGJXUTRBT2ltaE9TSmoxSC1mMzI0SmVIQ2lCYU9MblFYQ3pQaE52aVNTS2J2RWVn?oc=5" target="_blank" rel="noopener">피클플러스, &#x27;데일리쿠키&#x27; 공동구독 서비스 출시 | (주)피클플러스의 비즈니스 뉴스 | (주)피클플러스</a><div class="meta"><span>잡플래닛</span><span class="dot">·</span><span>15:57</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFAxcEJlajJ4cTNjNGpWNjFWdllibVc1VWpKb1NQME9PaWE3dUhqNjdQQzFzU1BwdmNtN1hxRVlYNXRWLWp1UTcydC1zLWhKUVNTWlpYY2dzMlo5ZXZyRmVONGtmUWZxWmxnY0NEbkluNA?oc=5" target="_blank" rel="noopener">[위클리오늘] 아모레퍼시픽, 이랜드월드, 코웨이(12.31)</a><div class="meta"><span>위클리오늘</span><span class="dot">·</span><span>15:57</span><span class="tag">아모레퍼시픽</span><span class="tag">클리오</span></div></article><article class="item" style="color:#A8456B"><a href="https://news.google.com/rss/articles/CBMiP0FVX3lxTFBhdXJBQVlXQ0loTWJfTlB1YWwtTTRwZ3dBcmhVSzRxeGlteWZaU1FhUks0M0xKRUxfMGxYUkFtUQ?oc=5" target="_blank" rel="noopener">LG생활건강 ‘닥터노비드’ 새 모델에 가수 존박</a><div class="meta"><span>사건의내막</span><span class="dot">·</span><span>15:38</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span><span class="tag">LG생활건강</span></div></article></section><section class="group" data-category="수출·해외"><div class="group-head"><span class="group-chip" style="background:#4E4380"></span><h3>수출·해외</h3><span class="note">수출 실적·해외 진출</span><span class="count">17</span></div><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE96VFRiak8wRWtFTk1Jc1NOcDBFSm9COGowWnJtQ3JuYUN0OXdxeUFPWUgxMGloR0xDOVZqSzhRUlFyT2I3Z195SWgtLTNPRGtBTVlBc1dJMHU4SWY5Sm9CSTRkZEJxcDlQVndF?oc=5" target="_blank" rel="noopener">작년 수출 1조1,931억 달러 &#x27;세계 4위&#x27; …새해 과제는 ‘지속 가능 성장’</a><div class="meta"><span>BBS불교방송</span><span class="dot">·</span><span>10:20</span><span class="dot">·</span><span class="dupes">10개 매체 보도</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBYMGcyTG1zam00dFhTQlQ0b1pkb190QV9vd0R2Y3dfd3ZJSGJReFlWSGIwUnY0alg5UENLb1o3emlPbktRaW5fOVVYUlBVeGlRTkgwSjRhbjA2RDRKbUhZSHJiVVFKeW1iOWpjbw?oc=5" target="_blank" rel="noopener">새해 첫날부터 EU·미국·중국 화장품 성분 규제 동시 시행…K-뷰티 수출 &#x27;성분표 재점검&#x27;</a><div class="meta"><span>파이낸스투데이</span><span class="dot">·</span><span>16:45</span><span class="dot">·</span><span class="dupes">4개 매체 보도</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9YT2tHejBLOXc3aEZfenNfYXdlZzlteTdQYkMtS056OUJweEk5dV9ZUXZsOHd0c1picjNBcmNOQkFWYnN0S2tpRWhuLUxnMktrUGdEbzFDbFF3aHZiQ3U5aW5YN2FlUHJpbFdHbGRTa1RPdw?oc=5" target="_blank" rel="noopener">[K-소비재 3대축] K뷰티 111억달러 수출의 숨은 손…한국콜마, 가동률 82% 풀가동에 1733억 &#x27;유턴&#x27;</a><div class="meta"><span>중앙이코노미뉴스</span><span class="dot">·</span><span>15:26</span><span class="dot">·</span><span class="dupes">6개 매체 보도</span><span class="tag">한국콜마</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnbkRPZGhZRDA4dWdQSjRhdUpoZVpfcFhVYXhNSGVXNGZPb2tTNlY3MGc4UmpRTkZfbjMwS0xPdXhwOHB0WUZDV191VzVyN1hFMV9sb2hodndGcEFicF9oOA?oc=5" target="_blank" rel="noopener">[칼럼] K뷰티의 역설, 수출은 웃는데 기업은 운다</a><div class="meta"><span>시사1</span><span class="dot">·</span><span>14:42</span><span class="dot">·</span><span class="dupes">5개 매체 보도</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBaY21wNXZ6NkhqWDVvU3FKdzZRREFrcnZqTWdPMG9WWWhzRWVMSmZ1OElhaUNmaXBfdnFRUzBraUd3Q0VHNUFCZlU1WjYxNFZYZFZBUHluUzYzYzBrcGt6dXlWa0dVbUl6RG1ycFktSlhIQ1NKRHRVMGtfUdIBgAFBVV95cUxPX0lQWTNlZUxzNHVsZ0FjZGNPUVdCN0pCaWFLU3VmZ3FuV3ZVLUliX2VHcF9JbEduTE9nZjNmUkNPWTVyek1yLUxoR0VVOFEyNno2UGd4Y0RPV1lHUmtVWGNxc2VZMHpEUXVXNlJXR2lrRm9ZSElLQ0tGdW44OHBscA?oc=5" target="_blank" rel="noopener">반도체가 대한민국 수출 지도를 바꿨다 … 1조달러 돌파·세계 4위 눈앞</a><div class="meta"><span>뉴데일리 경제</span><span class="dot">·</span><span>09:42</span><span class="dot">·</span><span class="dupes">4개 매체 보도</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE81a1AwTHcyaXQwMkpobVR3bmdaZHZFaXpWN0EweWlQekY3aHNYNnRLQkkwTkhKQ1NQMjdRMEc0Z0Jhemw4aWxzM0dPV3hJTGFiamxxcmFNUlM5STlLUXVHU0h4UU5rdWxXSEE?oc=5" target="_blank" rel="noopener">K-뷰티 수출 150억 달러 돌파 전망…서경배 회장의 2027 메시지도 달라졌다</a><div class="meta"><span>뷰티경제</span><span class="dot">·</span><span>12:30</span><span class="dot">·</span><span class="dupes">4개 매체 보도</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE90SzBQWk5FUDhVazNGR2ZMOXZGaEIzNG54YkRUb25uVWVkYkpOMUUtRUZlclNQVHZtei0yeDE2eUdWZGFFSmlHUWVkUTNTYUhGMUVZeHVULTFoSGZsLUkwazBVN0FjVlExMWdaaA?oc=5" target="_blank" rel="noopener">K뷰티 수출 증가율의 2배… 올리브인터내셔널, 올해 매출 3500억원 전망</a><div class="meta"><span>미디어데일</span><span class="dot">·</span><span>08:30</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBlX2Y3NGwxQW9tQW5MSG1nbkhKa3FGeC1CVGZraTFMbGQxdHRGN1JtckZacG42c1hBbkxfWE5VaWNaY2tkclg1Rm5JdVBoc2lxZUU4Y3lfSkxGRmI1bEdSVG9USTkzeHByT0RrblQ2ZkVQeTVhaVEtWmRUMjNzZw?oc=5" target="_blank" rel="noopener">지난해 수출 1조1931억달러 역대 최대…반도체 208% 급증</a><div class="meta"><span>m.thepowernews.co.kr</span><span class="dot">·</span><span>12:07</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9qUjM0aVZPSERLOHlLV3ZLTmhEQ3ZSOUZscV9IWnduci1LdU0tZzF4Z3RMQnQ5RmNleUE5R21XWDY1YWRvYUt1dXl0SFplcE8xQTlkTDREQ1FEbXpYSVpNRWt3Y0VKOFp4X1hkTlFn?oc=5" target="_blank" rel="noopener">2026년 12월 및 연간 수출입 동향</a><div class="meta"><span>서프라이즈뉴스</span><span class="dot">·</span><span>12:04</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FWGpiNFA4M3N0azJOeTZPb3dGUVhaLUFEMGU3UU5OdV9sVFNKeE1vLVBPNmVEcGtVS1dUb3dXYTVYbVc2RWNEV25FalhYaVNXVmgtRmpqSVlUSFNjd2Fv?oc=5" target="_blank" rel="noopener">반도체 5342억 달러…수출 1조 넘고 &#x27;세계 4강&#x27; 눈앞</a><div class="meta"><span>조세일보</span><span class="dot">·</span><span>11:54</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5PZVVmUHpRVzJzNnVUdTFRd1Z0OFVBbWI4THVCZDdmZ3ZmUjFuSkNfTkIwa0EzX3ZYS3RZek1hLURqR1FFcFIyNFZuU0VyYmhpZHE0ZGNvazJTbUxhWHJLYnRCeWlBVzQxd3hj?oc=5" target="_blank" rel="noopener">향수·립스틱·크림 EU 수출 비상?…1일부터 향료 2종 함량 제한</a><div class="meta"><span>헬스경향</span><span class="dot">·</span><span>12:02</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE5naXpnaGpaVW9aeldBZC16dDFScHBHeVJTZW12SUdNaTcxUEdEWDNPYWlKV05BT04tMnFKYlJnYVRub2NhUGxVNVllbXA3LVgzN3RoUw?oc=5" target="_blank" rel="noopener">수출 1조 달러 절반이 반도체…메모리값 꺾이는데 &#x27;다음 먹거리&#x27;는</a><div class="meta"><span>뉴스1</span><span class="dot">·</span><span>11:58</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uVUVQWGlSWldSR2JVVmZ6TUhjaFdONUNLcVpIRHNtM0xlaU5DeVBhZERtTmt6OUFXN0E1UVliYW1ONHAyNzFWVzN6aF8?oc=5" target="_blank" rel="noopener">AI·K뷰티 날고 車·가전 주춤⋯한국 수출 지형 변화[종합]</a><div class="meta"><span>아이뉴스24</span><span class="dot">·</span><span>10:39</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtMzE4b2RmRkVWZUdCVkVISnRxRU1KczFGTktlR291blR2QkVkR0R2NmUzUDUwbERMMlEwaEotLUFwS0pVWllqek4tRmtJQmU3a1JvQUItVEN6dmR4cUZQcw?oc=5" target="_blank" rel="noopener">[수출 4강] 1조달러 시대 새 숙제…쏠림·양극화 넘어 &#x27;함께 성장&#x27;으로</a><div class="meta"><span>아시아경제</span><span class="dot">·</span><span>10:02</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YdXpETy1sTTdtblVWdERJejB6Z1J4Z2p5bWNjMUltcmlwbTFmWFJsWER1dTRVWGhyVzd5WXlFckpXODFWNG16YW1HdTZINGpEYXZ4bUs4cXEyMks0dGhoRGtMN1dRRl9W?oc=5" target="_blank" rel="noopener">우송정보대·중국 닝보위생직업대, AI 뷰티 디자인 협업</a><div class="meta"><span>뉴스밴드</span><span class="dot">·</span><span>23:27</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1KZTFMMzhBSE1DUTNZMnVINE84T3g0VzUzOWRuLUo2SmhGM0QyTjAxOVFLZG13a2N4ZjNkWEhHV2F0NnByS2FHVmZha1AzN2hoVWQwT3A0c20xX0RoUG84VGR4aVVQVFlKOWtDRg?oc=5" target="_blank" rel="noopener">한국콜마&amp;웜저 공동 투자, 미국 시장 공략</a><div class="meta"><span>일요시사</span><span class="dot">·</span><span>18:20</span><span class="tag">한국콜마</span></div></article><article class="item" style="color:#4E4380"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQakpieWtMaWxKMlN5ZUk4RVJHeEVTY2U5RGRSdzA0QjdoMnB1ZTN5TDJ6ZWw5UHJNWUp3VWJtM0JaMzBLQ3V2ZmVnSUVIN3FWZnQ5VHRqY2MzUFRodHBLWmVxWXFpNFIybFlDZV9hYm4zcGl3Zk1WOEpfRGlrcEdNanhRVmtERy1CUkdsWklXS1cyS0s5ZlZHallnS3FQUQ?oc=5" target="_blank" rel="noopener">미국 공략 나선 K-뷰티, 기술 넘어 ‘증명’ 경쟁</a><div class="meta"><span>약업닷컴</span><span class="dot">·</span><span>16:53</span></div></article></section><section class="group" data-category="기타"><div class="group-head"><span class="group-chip" style="background:#8C8A93"></span><h3>기타</h3><span class="note">분류되지 않은 기사</span><span class="count">17</span></div><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaWIzRHl0OERHME43aVlpUEw5NVYxTTc2NEN4VkhEUlZwdlZIQ3Vld1FGMHpMbmVYTWZJTnVRSjcxMjhpYnBGcVFmVk5hbFJPSFBFWjhEZlpyNVXSAWBBVV95cUxPaFNPblJuLW1NVHAyQlBSeUhKWk9ScU5qdXlzTmdpNDR3ZVAzTUsxYlE5SVlhb2NvSUNsdlp5WDFoSVlBcDRXRDFxdHNuMFRtS0VaUUQ4QU1xVlNuZ0dzUEM?oc=5" target="_blank" rel="noopener">맞춤형 립 제조·피부 노화 30초 진단…K-뷰티, 2027 CES 출격</a><div class="meta"><span>연합뉴스</span><span class="dot">·</span><span>08:30</span><span class="dot">·</span><span class="dupes">8개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE8wVjI1UGNyU1hTMF9XZ2JrYVNXSDhDMUV4WmxudFk2ZXBacUpjYUxQNHk4Ri1hSTdPZjNMbWJXOC1rbnRvZVYzQk41WTdxbngwSU1qY0J3a0hRSjNXTlhQZi0tWExvS2c0Wnc?oc=5" target="_blank" rel="noopener">[신년기획 / K뷰티·패션 성장 전략①] 세계로 뻗는 K뷰티·패션···외형 성장 넘어 내실 다지기</a><div class="meta"><span>서울파이낸스</span><span class="dot">·</span><span>10:00</span><span class="dot">·</span><span class="dupes">6개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5ieENILVd5d1hVeWcxQTJBMWVyaGgxNThZdnVzZlZENjdobWZBWGxlMVpJTkRVOHVheEJsM05TbUpIbkxvSHM5aHZOV0xnREdrVVBMcERBSm5XSG9vaDE0WjNaTUlwdEkzTDM0TQ?oc=5" target="_blank" rel="noopener">K뷰티의 경쟁 무대는 세계다</a><div class="meta"><span>매경헬스</span><span class="dot">·</span><span>08:00</span><span class="dot">·</span><span class="dupes">5개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE04YjZGN0czS2NCVFZOanRGZU1tTXRuQkdsN01hN1kwRG5KSDh3LVVLRlR3OVVhUTUxbXR1dnZVRmwzLV9OeW9xUHBiTUZfYkVGNURkbGdwaUVrWVZFTWo2dmFLa1dJR2xpYV9MUnl3MVAzSEpDLU1N?oc=5" target="_blank" rel="noopener">[신년사] 한국약국화장품학회장 양덕숙</a><div class="meta"><span>약업신문</span><span class="dot">·</span><span>06:54</span><span class="dot">·</span><span class="dupes">5개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFAzeEV1TUktVmwyVzhKSGFEWkd6dDNBTER5TF9FUkM5WHJXRGxFUVZYbzhqbE1zTjN1VjRrclRwbjRsWEdNVHFvR1dhQzZIR2gyd0R4RkhpWUxteVRJYlNUek5Rc1BWcTBZVU5tUVZhb3o?oc=5" target="_blank" rel="noopener">마법에 빠진 화장품 업계, 새해 한정판으로 틈새시장 공략 [최기자의 화장품 털기]</a><div class="meta"><span>시장경제신문</span><span class="dot">·</span><span>00:02</span><span class="dot">·</span><span class="dupes">4개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTGhVOEN0SVBsUjE1bDBnOEVsbS1TejBlc3g5cXdJUWZCaDRVdFJ0QUY2b0VFa2pjZkhmWEx1RGhtaVFBMTZENE44aDFwQUNGVmhKcUxqN3hVSFM1dERNZW1JdDJWeDR3blJMemNhNVo?oc=5" target="_blank" rel="noopener">연말부터 2027년 시장 선점 경쟁... 화장품 업계, 새해 공략 시동</a><div class="meta"><span>시장경제신문</span><span class="dot">·</span><span>19:26</span><span class="dot">·</span><span class="dupes">4개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE10WUoyVHA3d3Zld3pEaHlBNl9oV3ZzZ3pqQ3czUTZ2UmdxMm1PYmxGT24zSm8yMlJTNDRkeW9KWTJLdFVlMDgxWUl1Ujk0dDJtRUxLc3NuLU5IUmRSNUFqVkNn?oc=5" target="_blank" rel="noopener">화장품만 팔지 않았다…김병훈이 바꾼 K뷰티 성공 공식</a><div class="meta"><span>이코노미스트</span><span class="dot">·</span><span>09:33</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFAyVjFQYklmNVpjVy1JTnpqUXg3ZmVPemg3STNEYXF1SmxETURaZGpwd1hyVWRndC0yNVo2N0hmZmxuX2hESDNMbkJtWnpiaENfSlB1RG1ISkt4M012Sm5Yd3I3OTVmYW4zaDdnSWM1YkZFVHM?oc=5" target="_blank" rel="noopener">K-뷰티, AI·미용 의료기기 앞세워 CES 2027 출격</a><div class="meta"><span>Dosya Haber</span><span class="dot">·</span><span>08:50</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1VTl85R0JsOWc5am1UNlUyUWR0S1QzaTBqcXF5UzNlM01YNm14MzNQMkR1ZWx5ZW00MEVTUEJ2bk5VZjkzNjk2dVBmOGRIaWpmWFI0QV9sd1RHRVR4eEh4WGVORmVOMF9fOWc?oc=5" target="_blank" rel="noopener">K-뷰티, 이제 새로운 시간을 쌓아갈 때</a><div class="meta"><span>THE K BEAUTY SCIENCE</span><span class="dot">·</span><span>07:00</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5eXIwWTE0TXhWM1pyYlMtdWE0a2tZT3ZhX09SbzkyZVZLNTN6a2tqWnhYYjZXaTBDLXc2Vy00TG1zSkhnRllsVHdjZV9ITjhNOHZMRXV5VEFXMjVuUmxlTE94TQ?oc=5" target="_blank" rel="noopener">[2027 신년특집] 인공지능(AI)이 바꾸는 뷰티산업의 생존과 미래</a><div class="meta"><span>코스모닝</span><span class="dot">·</span><span>06:02</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5nZEV6cDd1dmlQeVdCY2tmR190aHZzY0w2UjdZWEtiM2k5emlWVGtrRDEzZ0x3UHFRZ0ZuZThEZTlZaGtPMUVfa2lfVkpFeTNVSl9ENjNILUc3MkdlNTkzVWg3VzllLW4wSXRV?oc=5" target="_blank" rel="noopener">화장품을 넘어, 하나의 뷰티 생태계로</a><div class="meta"><span>주간신문씨엠엔</span><span class="dot">·</span><span>00:40</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1XQlRIbm5JTGxnd2lIdWhrNnN6QVJkdlFFWi03RXlvZ0pQbngzeTZLSUVXMEJQSjVfcWNoMmQydkJiYWpEOVZBcWJiVl96U09BTWV5Y3RtYmhHRDllbHk0QmMxZnJ4aTNVTi1ocHEwM1k?oc=5" target="_blank" rel="noopener">서경배 화장품협회장 &quot;성장의 속도만큼 품질과 안전에 대한 신뢰 쌓아야&quot;</a><div class="meta"><span>시장경제신문</span><span class="dot">·</span><span>00:30</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFB2R1FkLUhnNjhodEo1bFNLVDFoeFVoNERTLTc0TXMyUkxxckg0VFpMcmx3dnlDU2txdWtIWU5jZjlFbkRBc2lWb3dSY2QxNHhlcml1WmFFUzBEY3YxQ2o5WGlJMnhJTlZsNDVn?oc=5" target="_blank" rel="noopener">[2027 신년기획] K뷰티, 이제 실력으로 증명하라!</a><div class="meta"><span>주간신문씨엠엔</span><span class="dot">·</span><span>00:15</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE4tWWNlcjVraUpPM0Z5RnZmazg3Z1ItVTE5TWp4QXl2OTVuUTl6ckhCM3BxSy14X1NFdnFrczFBNUJXZmF4YVJCY0VCS2tPWnc5NHJUczZzdUxta0dRdGVVdVBuNVR3T2hyUTlKWGZGQVg?oc=5" target="_blank" rel="noopener">외형 성장 넘어 내실까지... K뷰티 기업들, 빛나는 2026년 성적표 발표</a><div class="meta"><span>시장경제신문</span><span class="dot">·</span><span>19:19</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZYTZKbkMtWlYzaVN5U0Y1cm1OQkgtdWFLc2RPaTFwUWRWYVIybjFvZFN3OU0wR1duUEIwcFR6bnlNSlhZLVRMalRuWUJleHRXQkJDQWJZdUVKZVBEYkJhS1VUeXgxTm4wYkFRelIwVEg?oc=5" target="_blank" rel="noopener">새해에도 계속되는 &#x27;성수 팝업 시대&#x27;... 2027년 첫 주인공은?</a><div class="meta"><span>시장경제신문</span><span class="dot">·</span><span>19:09</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE0ybGdkOEthT1F3ZF9MNS1tNjI1UldDbERJdzhoUmRDWEFKRHpOaGxLZk9DNG1SQktUQTdJS2Fud3VndXpYTmxvei1DT24?oc=5" target="_blank" rel="noopener">[CES 2027] 먹고 자고 꾸미는 일상까지⋯AI에 빠진 뷰티·헬스케어</a><div class="meta"><span>아이뉴스24</span><span class="dot">·</span><span>16:30</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article><article class="item" style="color:#8C8A93"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHBGeUpfeHVZRHM2UGt3RGpmNmt2eXNBR3RpMDhYSkU2X0hZaGxCNTcybUJZR09OZGJTV3NUVkxTUEZrUnJJREhwQlliM1BuSGdycy1FNGVmcmRjN3h3SjVZOV9oQVBaRXhuMTFFTDlRcmt0X0JWRklIUFdMdS01NHYtTFJ1VTVQVm5JYVhpaDFRQQ?oc=5" target="_blank" rel="noopener">의약품 및 화장품 산업의 디지털 전환과 행정 절차 개혁.</a><div class="meta"><span>Vietnam.vn</span><span class="dot">·</span><span>14:21</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span></div></article></section><section class="group" data-category="유통·채널"><div class="group-head"><span class="group-chip" style="background:#8A6634"></span><h3>유통·채널</h3><span class="note">리테일·이커머스·면세</span><span class="count">8</span></div><article class="item" style="color:#8A6634"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5BYzFScXZtYkd0Tk5Xc1VPMmszbWJ3UTRpNjZBOTJNeDF1dGIxbTZGYWR0TUFBTkItNjNuTnVkRy01SF9HZGZlYWpwY3oxX3lQd2hKZ3N1SVlOWjdDOFVhRzV6Rzk3enNybktj?oc=5" target="_blank" rel="noopener">K뷰티, 유통의 미래를 바꾸다</a><div class="meta"><span>주간신문씨엠엔</span><span class="dot">·</span><span>00:59</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span></div></article><article class="item" style="color:#8A6634"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFA4WVc4TURFRWZDUlN1N25jd2VRZTB4QkxPRThjNGVsMUhyM05vR0FzMHd2WnQ4MHRfSXFjRGk0TnliTDVWT04tdzE4TVhqbzlDdHRLZ2FWcTRObEJzRldGZjktRnpLM0RNLTRXbEhmQjAzSmM?oc=5" target="_blank" rel="noopener">올리브영 구매 회원, 올해 평균 10번 결제…절반은 매장·온라인몰 모두 이용</a><div class="meta"><span>오늘경제</span><span class="dot">·</span><span>14:43</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span><span class="tag">올리브영</span></div></article><article class="item" style="color:#8A6634"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYVklndkszUHpHd1JoN3VGVmtCYnhzTWk0YUo0d1hvZWZ5OXE5UmxVeWIxSFRaVnY5TXE2dmZ4YmVtRUxFWmJ3NEhZdkVTYkt3TWlnWlVvYkk4Rlh2RDFpRw?oc=5" target="_blank" rel="noopener">‘붉은 양의 해’ 유통가 양띠 리더 12인…신동빈부터 91년생 창업가까지</a><div class="meta"><span>마이데일리</span><span class="dot">·</span><span>10:00</span></div></article><article class="item" style="color:#8A6634"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1oTWFTNkI4cnlYVGcySXliU0VGRzQ3bnVaZFkzYXAwMWN0R2J4ck5BRm1QOEwtek5BSXd0aG9JZUdQMV9PSU90dDZQUUFyeTNUUDZlS3ZtQi0wWUZUN2RlZkVVV2lkNjQ3UWc?oc=5" target="_blank" rel="noopener">K푸드·뷰티 힘주는 면세점···단독 상품 앞세워 외국인 공략</a><div class="meta"><span>뉴스웨이</span><span class="dot">·</span><span>07:54</span></div></article><article class="item" style="color:#8A6634"><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CR2IydXRUdFFZeE5Od3E0cFBUU1QtUEdMWnF3NG15VWQ4U01VTndpYXVHblRLdXB6a29IUktEdGtTWGhoWWlKbGpnQ2E?oc=5" target="_blank" rel="noopener">새 변화 속 2027 유통산업 무엇을 준비하나</a><div class="meta"><span>테넌트뉴스</span><span class="dot">·</span><span>00:13</span></div></article><article class="item" style="color:#8A6634"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBTcDA2MHVLOXE4a1NtRjlaZWozVUJfOGlCWFlvbVEwYWxfSmZHaVZWSmNpci10QVF3ekZSVXFXSFRQX2R1Uy1nZE1sUWk2Z2NUeFZ5ZUFpOUwtVmFCbmU0ZHZ0Q0x4aHRZcDJYTQ?oc=5" target="_blank" rel="noopener">올리브영 W케어 오프라인 외국인 매출 438% 늘었다</a><div class="meta"><span>스페셜경제</span><span class="dot">·</span><span>16:10</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span><span class="tag">올리브영</span></div></article><article class="item" style="color:#8A6634"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE43LU1BZFJrb2hBQ0FrVXJuT1lhZkxYMUZ4b2hrMUtjWDdZc1NrWkZ3MXVsRVUtNDZNamJ4TFdWcFpNQ2psMXRrbFlVSzdGNHk4X2hzSXdsOWRJOVZWYmdwUVF5OEQ?oc=5" target="_blank" rel="noopener">외국인 K뷰티 쇼핑 전국 확산…유통가 주도권 경쟁</a><div class="meta"><span>포쓰저널</span><span class="dot">·</span><span>15:09</span></div></article><article class="item" style="color:#8A6634"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HeWNuVU5OX1IwM2h1VVdycXlrUVFhODI3Tlc4aHNPN3hDeVMzcDVJRGE3a1pmTWlZbmpXQkg0bnhuLU5kemljRXhDVjJ2VXlmd2lJRkhqdmRXODNaRE5oSEdlOEt4Zw?oc=5" target="_blank" rel="noopener">태웅로직스 인니 법인, 물류·유통 할랄인증 취득</a><div class="meta"><span>콜드체인뉴스</span><span class="dot">·</span><span>14:57</span></div></article></section><section class="group" data-category="ODM·OEM"><div class="group-head"><span class="group-chip" style="background:#3F5C82"></span><h3>ODM·OEM</h3><span class="note">제조자개발생산·수탁 제조</span><span class="count">4</span></div><article class="item" style="color:#3F5C82"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5vVEdCZFROZDctaF9yb1VXbTI1ejBhRkkySXJ5MEZIVGNVVWRQbHpZb0FUaVZfejZOOGs4emZFUG1LdG5qMTl5NjJKVkJpT1dLa0lQUmwwRVkzdnRnTDYxSmtDRlByVW9GYlE?oc=5" target="_blank" rel="noopener">[주가로 읽는 K-뷰티·2026 결산] ODM주 두 배 상승…성장주 외국인 보유율 급증</a><div class="meta"><span>뷰티경제</span><span class="dot">·</span><span>19:35</span><span class="dot">·</span><span class="dupes">7개 매체 보도</span></div></article><article class="item" style="color:#3F5C82"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE84U2V5WUtodEkwZTBFakJlQnFtMVROYnMtYkFBMWxST3U0Sy14Zl90eDR1WGQybTZYVWk2Mmt4VHAwZThaOUcxYWl0bXZtQlpYSzlWaDZwQ3hETnIxSWxOc09BVWY1ZWRoZjdTNtIBcEFVX3lxTFBPZmlpWUY2cG5walBfc1plQnBWdzZTQkdPaHpkeml0bkFqN3Z4by1aTDlmQXFDSWdNVlVtOXJXa2dyeDlwMGxQc1h4Slp4R0hKYU9oTDNpY18zSnF1TVo0aHNWdGk4SEEyQ3ZZWFJxc1M?oc=5" target="_blank" rel="noopener">코스맥스, 6개국 생산망으로 K뷰티 영토 넓힌다</a><div class="meta"><span>엠에스투데이</span><span class="dot">·</span><span>12:26</span><span class="dot">·</span><span class="dupes">3개 매체 보도</span><span class="tag">코스맥스</span></div></article><article class="item" style="color:#3F5C82"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBwWkpEUlFqRHZUdGRDcTBteC1xaW9lU3l0U21tcklnc240VWFaa3pYU3JDMnUzLWpDc1owTkE1OXBKSlJCV3JTMDRtelpCU2JDMVV6TEZsUTNyeXlTMU1oQUNFRXM5d0lacnR3?oc=5" target="_blank" rel="noopener">北 &quot;올해 수백 개 공장 &#x27;2월2일제품&#x27;·GMP 인증&quot;</a><div class="meta"><span>SPN 서울평양뉴스</span><span class="dot">·</span><span>16:38</span></div></article><article class="item" style="color:#3F5C82"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQnpJeTl1WUpJZTlMZmx4V290dXB6OThrRi0xY0FWV0Rfczhhd3RqOC1CR3oxYkMteWxZbUhieFM3ejVpOEFlMF91Yzd6dFlEMmh2Z2taRDU2ejg?oc=5" target="_blank" rel="noopener">이병주 부회장 전략 통했다…코스맥스 美 법인, 9개월 만에 작년 매출 넘어서</a><div class="meta"><span>에너지경제신문</span><span class="dot">·</span><span>15:54</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span><span class="tag">코스맥스</span></div></article></section><section class="group" data-category="규제·정책"><div class="group-head"><span class="group-chip" style="background:#2F6560"></span><h3>규제·정책</h3><span class="note">인허가·규제·정책</span><span class="count">4</span></div><article class="item" style="color:#2F6560"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lT0N1M3h1SlAwRlBpd1dRclk4cXYxUmlzaC1rdFI4NVF5bkw2bnpJVHNTRzYtYlJ0MjZndUZLSzUtd0xzWEk1ZXlJS1NfUk1jU2Q3eWUxamVXQzlGNEZJMmZybkZLMFU?oc=5" target="_blank" rel="noopener">[단독] 美 FDA, LG생활건강·코스맥스 화장품 통관 거부 … 과거에도 수입경보</a><div class="meta"><span>헬스코리아뉴스</span><span class="dot">·</span><span>17:02</span><span class="dot">·</span><span class="dupes">4개 매체 보도</span><span class="tag">LG생활건강</span><span class="tag">코스맥스</span></div></article><article class="item" style="color:#2F6560"><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNckNSM1VYSnE1eHA1ZzBOd184ZFZfTjJHMVdmeE15ZFBGaVl2N0VGYi1sVnhtV0lZYzRRX0FPR2R6b3FmWlZNcEFkNllISlhhLXNwOUIyNnRLdl9aMkEtWW56M2RYYkRfNWJWbHpDdjgwc2I5THF2NzZNUy14MTk0c1Z3?oc=5" target="_blank" rel="noopener">[신년사]오유경 식약처장 &quot;AI로 허가·심사 혁신…&#x27;K바이오&#x27; 글로벌 진출 지원&quot;</a><div class="meta"><span>아시아경제</span><span class="dot">·</span><span>00:31</span></div></article><article class="item" style="color:#2F6560"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxNjBRM3RYUnJLOFlqaFVFRXpmN2c4NEl2ZVpPSVFHajJvdnZhN2twMEhWRWdHWFdiRVFOcjVxQXoxVjRPZHg5MFkwdEVkNDlWLVZIam5zZ29PLWYtaXlfMA?oc=5" target="_blank" rel="noopener">달바글로벌, 첫 지속가능경영보고서 발간…“전 제품 100% 비건·FSC 인증”</a><div class="meta"><span>마이데일리</span><span class="dot">·</span><span>11:07</span><span class="tag">달바</span></div></article><article class="item" style="color:#2F6560"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1LYnZCMVhGNXdhWER6NUxqM3ozX2djd0pubHdfeDE1MWh6V0ZfSjFzcUJZOFhQMzBuRm44WFRCSmFGUmkwYjlzR2FaMFN2SWR1eWwyRG56Y1o3Y243cDZzeWJvVERVclk3Z1U0d0l3?oc=5" target="_blank" rel="noopener">[신년사] 오유경 식약처장 “빈틈없는 안심·함께하는 안전·막힘없는 성장”</a><div class="meta"><span>이투데이</span><span class="dot">·</span><span>00:00</span></div></article></section><section class="group" data-category="실적·공시"><div class="group-head"><span class="group-chip" style="background:#7A4A55"></span><h3>실적·공시</h3><span class="note">실적 발표·공시·M&amp;A</span><span class="count">3</span></div><article class="item" style="color:#7A4A55"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNENhRlFIOEdESVprRjFrS1FXU0N3WXFfbTgzelh1Ykl2MXJpUE1lNElTd284SXEwLXdPeEljRndBbHp6WGVjWERJVDNsU3k5M0xPc3pXYW5wc28?oc=5" target="_blank" rel="noopener">에이피알, 닥터멜락신 인수 마무리…글로벌 K뷰티 쌍두마차 구축</a><div class="meta"><span>위메이크뉴스</span><span class="dot">·</span><span>14:39</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span><span class="tag">에이피알</span></div></article><article class="item" style="color:#7A4A55"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFB6VVFaLTQ0dENCckFvXy1TcV81a2c4WjA4aEF1cDZVYmtNSEJBVXZCbVRWbWp6SFFleVVwQXB6TU9tai1qNWFBSjc1NC0tUkE0aUF3T0NBOENaV0FwLXpsS3hCOXJuNGlDUndORg?oc=5" target="_blank" rel="noopener">태광산업, 사업계획 종료일 2027년 말로 변경…헬스케어 기업 인수 추진</a><div class="meta"><span>파이낸스투데이</span><span class="dot">·</span><span>15:54</span></div></article><article class="item" style="color:#7A4A55"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhWEtyTUt6OVNlc0F2YjRKbk9lRTJWcms2WFZDQnZ2LVFBOWw2aFhhMndfRllkdlhFR3dZbUhDb18xR09QWEh5bXdoS1prSnprZEpZWE5rMDA?oc=5" target="_blank" rel="noopener">&#x27;메디큐브 다음은 닥터멜락신&#x27;…에이피알, 3900억 인수 마무리</a><div class="meta"><span>더트래커</span><span class="dot">·</span><span>14:57</span><span class="tag">에이피알</span></div></article></section><section class="group" data-category="주가·시황"><div class="group-head"><span class="group-chip" style="background:#6A6472"></span><h3>주가·시황</h3><span class="note">주가 등락·증권가 전망</span><span class="count">2</span></div><article class="item" style="color:#6A6472"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxS2diSmhLREdHZWlRTVZHTnBiaE1iaUNvblpGclRpRWVfeTB5STZOTGIweWN3Qm1yVUpZSk1QTEx0MlJMMGRSemdqVVlWVmF6TXc?oc=5" target="_blank" rel="noopener">중동 악재에 &#x27;AI 속도조절론&#x27;…코스피, 3%대 급락세(종합)</a><div class="meta"><span>매일경제 마켓</span><span class="dot">·</span><span>10:59</span></div></article><article class="item" style="color:#6A6472"><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qVmhTVlc1NDI3dHRVQ2VPQmpRT3hJUHZQczYwVWR1Nl84OEVMTml5eGNDUkppVFUwZEJ5V01DeG8xcjVvLUdOang4QQ?oc=5" target="_blank" rel="noopener">[마감분석] 에이피알 3.95% 상승하며 30만3000원 마감</a><div class="meta"><span>재경일보</span><span class="dot">·</span><span>17:24</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span><span class="tag">에이피알</span></div></article></section><section class="group" data-category="원료·부자재"><div class="group-head"><span class="group-chip" style="background:#5F7343"></span><h3>원료·부자재</h3><span class="note">원료·용기·패키징</span><span class="count">2</span></div><article class="item" style="color:#5F7343"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1KNDREeVo5Rm13U3YzNHFURUlINVAwdTlKcGdTZnR3M2VTSkd5Yk5weElmUmszM1Frd0hZVFc0S3ZVaEJSTXk5SGZFNnNnY0UxdFlydDdTMTNxT192S3B3NlVTZFVHME1oU3lBQlZR0gFzQVVfeXFMTV9OWEJvbkhSX250YXJqY1lybXBIQm5rUXZCZlZiMmJVVXRlMnJiMUx2ZEh1NDZFQWR5UG9Eb3ByNnZmN0FpTkhod2dLN1BSMENDdmJmTE1YbzhnWUc3dUhvSkVDVDVRcGlpN3l5c19HZFJtYw?oc=5" target="_blank" rel="noopener">제이제이웍스, 강원도 감자를 발효해 고부가 기능성 화장품 원료·제품 생산</a><div class="meta"><span>한국일보</span><span class="dot">·</span><span>15:10</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span></div></article><article class="item" style="color:#5F7343"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EczRxODNCVGhKT2lmSGhqX1h6MVkyZjZUQjNPSXNrSUZqTjVhcXJwQnJaQUFGa2dGT1ZSVkNMaDVZVUNncV84bE11N0hzOE12R1NlVGZMWlFrYlhqMDhxb0hUaw?oc=5" target="_blank" rel="noopener">고창 땅콩·복분자, 고부가가치 산업 소재로…식품·화장품 기술이전 성과</a><div class="meta"><span>더펜뉴스</span><span class="dot">·</span><span>12:50</span><span class="dot">·</span><span class="dupes">2개 매체 보도</span></div></article></section></div>
+  <footer class="foot">갱신 2027-01-01 12:24 KST · 구글 뉴스 RSS 수집<div class="archive">지난 기록 <strong>01-01</strong><a href="2026-12-31.html">12-31</a><a href="2026-12-30.html">12-30</a><a href="2026-12-29.html">12-29</a><a href="2026-12-28.html">12-28</a><a href="2026-12-27.html">12-27</a><a href="2026-12-26.html">12-26</a><a href="2026-12-25.html">12-25</a><a href="2026-12-24.html">12-24</a><a href="2026-12-23.html">12-23</a><a href="2026-12-22.html">12-22</a><a href="2026-12-21.html">12-21</a><a href="2026-12-20.html">12-20</a><a href="2026-12-19.html">12-19</a></div></footer>
+</div>
+<script>
+// 구간 폭을 재서 글자가 잘리기 전에 미리 숨깁니다.
+// 창 크기가 바뀌어도 다시 계산합니다.
+const segments = document.querySelectorAll('.strip button');
+
+function fitSegments() {
+  segments.forEach(seg => {
+    const w = seg.offsetWidth;
+    seg.classList.toggle('tight', w < 104);
+    seg.classList.toggle('micro', w < 46);
+  });
+}
+
+fitSegments();
+window.addEventListener('resize', fitSegments);
+
+// 웹폰트가 늦게 오면 글자 폭이 바뀌므로 한 번 더 계산합니다.
+if (document.fonts && document.fonts.ready) {
+  document.fonts.ready.then(fitSegments);
+}
+
+const buttons = document.querySelectorAll('[data-filter]');
+const groups = document.querySelectorAll('[data-category]');
+
+function apply(target) {
+  buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === target)));
+  groups.forEach(g => {
+    g.style.display = (target === 'all' || g.dataset.category === target) ? '' : 'none';
+  });
+}
+
+buttons.forEach(b => b.addEventListener('click', () => apply(b.dataset.filter)));
+
+document.querySelectorAll('[data-jump]').forEach(seg => {
+  seg.addEventListener('click', () => {
+    apply(seg.dataset.jump);
+    document.getElementById('feed').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+</script>
+</body>
+</html>
